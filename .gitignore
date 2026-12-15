@@ -1,0 +1,25 @@
+# Secrets & credentials
+.env
+.env.*
+*serviceAccount*.json
+*service_account*.json
+*adminsdk*.json
+*credentials*.json
+*.pem
+*.key
+
+# Personal / binary documents & databases
+*.pdf
+*.db
+*.xlsx
+*.csv
+
+# Build & environment folders
+venv/
+.venv/
+node_modules/
+dist/
+
+# OS & local email bundle
+.DS_Store
+Christmas-Iron-Chef-2026-Draft.html

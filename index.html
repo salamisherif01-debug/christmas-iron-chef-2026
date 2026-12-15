@@ -1,0 +1,3024 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <title>Christmas Iron Chef 2026 · Edmonton</title>
+  <meta name="description" content="Annual Christmas Iron Chef 20-year family tradition in Edmonton, Alberta. Saturday, December 19, 2026. Doors 3:30 PM, starting 4:30 PM. Secret ingredient: Apples." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,500;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Edmonton White Christmas & Honeycrisp Apple Palette */
+      --snow: #FFFFFF;
+      --porcelain: #F8F4EE;
+      --porcelain-deep: #EFE9DF;
+      --ink: #171210;
+      --ink-body: #342B27;
+      --ink-muted: #5F544E;
+      --red: #C01926;
+      --red-deep: #96101A;
+      --red-bright: #D62432;
+      --red-tint: #FDF2F3;
+      --red-border: rgba(192, 25, 38, 0.25);
+      --brass: #876018;
+      --brass-light: #FFF1D0;
+      --holly: #1B5A38;
+      --holly-tint: #EEF7F2;
+      --hairline: rgba(23, 18, 16, 0.11);
+      --hairline-strong: rgba(23, 18, 16, 0.2);
+      --white-hairline: rgba(255, 255, 255, 0.24);
+
+      /* Strict 2-Font Typography & 3-Step Body Scale */
+      --display: 'Source Serif 4', Georgia, serif;
+      --sans: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --text-heading: clamp(2.15rem, 4.1vw, 3.45rem);
+      --text-body: 1rem;
+      --text-sm: 0.875rem;
+
+      --radius-sm: 8px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --max-w: 1200px;
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-soft: 0 20px 54px rgba(23, 18, 16, 0.09);
+      --shadow-lift: 0 28px 68px rgba(23, 18, 16, 0.16);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--snow);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+      scrollbar-color: rgba(192, 25, 38, 0.36) var(--porcelain);
+      scrollbar-width: thin;
+    }
+
+    ::selection {
+      background: rgba(192, 25, 38, 0.16);
+      color: var(--red-deep);
+    }
+
+    ::-webkit-scrollbar { width: 9px; }
+    ::-webkit-scrollbar-track { background: var(--porcelain); }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(192, 25, 38, 0.32);
+      border-radius: 999px;
+      border: 2px solid var(--porcelain);
+    }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(192, 25, 38, 0.56); }
+
+    body {
+      background: var(--snow);
+      color: var(--ink);
+      font-size: var(--text-body);
+      line-height: 1.62;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; text-underline-offset: 4px; }
+    button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+    h1, h2, h3, h4 { text-wrap: balance; }
+    p { text-wrap: pretty; }
+
+    :focus-visible {
+      outline: 2px solid var(--red);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    .scenic-crimson :focus-visible,
+    .btn-primary:focus-visible,
+    .time-step-card.finale :focus-visible,
+    .prize-card.featured :focus-visible {
+      outline-color: var(--snow);
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 20px;
+      z-index: 600;
+      background: var(--red);
+      color: var(--snow);
+      font-weight: 600;
+      font-size: var(--text-sm);
+      padding: 10px 18px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-lift);
+      transition: top 0.2s var(--ease-out);
+    }
+    .skip-link:focus { top: 16px; }
+
+    /* Top Scroll Progress Ribbon */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 100%;
+      z-index: 260;
+      background: linear-gradient(90deg, var(--red), #E4B14C, var(--red-deep));
+      transform: scaleX(0);
+      transform-origin: left center;
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    /* Inline SVG Icons */
+    .ico {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 1.8;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .star-crest {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+      fill: var(--red);
+    }
+
+    /* Ambient Edmonton Snowfall Canvas (On by Default, Respectful of Reduced Motion) */
+    #snowCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 90;
+      opacity: 0;
+      transition: opacity 0.6s ease;
+    }
+    #snowCanvas.active { opacity: 1; }
+
+    /* Celebration Spark Overlay for Tasting Pad Votes */
+    .spark-burst {
+      position: fixed;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 400;
+      animation: sparkFly 0.72s var(--ease-out) forwards;
+    }
+    @keyframes sparkFly {
+      from { opacity: 1; transform: translate(0, 0) scale(1); }
+      to { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(0.2); }
+    }
+
+    /* Scenic Parallax Backdrop Architecture (Every Section Has Real Visual Depth) */
+    section {
+      position: relative;
+      padding: 108px 0;
+      scroll-margin-top: 74px;
+      overflow: hidden;
+    }
+    .section-bg {
+      position: absolute;
+      inset: -10% 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .section-bg img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      will-change: transform;
+    }
+    .section-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+    .veil-linen {
+      background:
+        radial-gradient(ellipse 64% 78% at 50% 50%, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.14) 100%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.65) 0%, rgba(255, 255, 255, 0.08) 16%, rgba(255, 255, 255, 0.08) 84%, rgba(255, 255, 255, 0.72) 100%);
+    }
+    .veil-hall {
+      background:
+        linear-gradient(180deg, rgba(250, 246, 240, 0.72) 0%, rgba(250, 246, 240, 0.36) 20%, rgba(250, 246, 240, 0.42) 80%, rgba(250, 246, 240, 0.82) 100%);
+    }
+    .veil-hall-crisp {
+      background:
+        radial-gradient(ellipse 68% 76% at 50% 54%, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0.24) 100%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.14) 22%, rgba(255, 255, 255, 0.45) 100%);
+    }
+    .veil-crimson {
+      background:
+        linear-gradient(90deg, rgba(150, 16, 26, 0.92) 0%, rgba(176, 20, 32, 0.76) 48%, rgba(176, 20, 32, 0.22) 100%),
+        linear-gradient(180deg, rgba(140, 14, 24, 0.32) 0%, rgba(140, 14, 24, 0) 25%, rgba(140, 14, 24, 0.35) 100%);
+    }
+    .scenic-crimson {
+      color: var(--snow);
+      background: var(--red-deep);
+    }
+
+    /* Top Navigation */
+    .nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 150;
+      background: rgba(255, 255, 255, 0.76);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(23, 18, 16, 0.06);
+      transition: background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .nav.scrolled {
+      background: rgba(255, 255, 255, 0.94);
+      border-bottom-color: var(--hairline);
+      box-shadow: 0 8px 28px rgba(23, 18, 16, 0.06);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 18px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-family: var(--display);
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+    .brand-year {
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--red);
+      padding-left: 2px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      font-size: var(--text-sm);
+      font-weight: 500;
+      color: var(--ink-body);
+    }
+    .nav-links a {
+      position: relative;
+      padding: 6px 0;
+      white-space: nowrap;
+      transition: color 0.2s ease;
+    }
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 2px;
+      background: var(--red);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform 0.25s var(--ease-out);
+    }
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--red);
+    }
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .snow-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 0 13px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline-strong);
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      background: var(--snow);
+      white-space: nowrap;
+      transition: border-color 0.2s ease, color 0.2s ease, background 0.2s ease;
+    }
+    .snow-toggle:hover { border-color: var(--red); color: var(--red); }
+    .snow-toggle[aria-pressed="true"] {
+      border-color: var(--red-border);
+      background: var(--red-tint);
+      color: var(--red-deep);
+    }
+
+    /* Mobile Menu Toggle */
+    .menu-toggle {
+      display: none;
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline-strong);
+      background: var(--snow);
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 5px;
+      transition: border-color 0.2s ease, background 0.2s ease;
+    }
+    .menu-toggle:hover { border-color: var(--red); background: var(--red-tint); }
+    .menu-bar {
+      width: 18px;
+      height: 1.75px;
+      background: var(--ink);
+      border-radius: 2px;
+      transition: transform 0.28s var(--ease-out), opacity 0.2s ease;
+    }
+    .menu-toggle[aria-expanded="true"] .menu-bar:first-child {
+      transform: translateY(3.35px) rotate(45deg);
+    }
+    .menu-toggle[aria-expanded="true"] .menu-bar:last-child {
+      transform: translateY(-3.35px) rotate(-45deg);
+    }
+
+    /* Mobile Drawer */
+    .mobile-drawer {
+      position: fixed;
+      inset: 74px 0 0 0;
+      z-index: 140;
+      background: rgba(255, 255, 255, 0.98);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      padding: 28px 24px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transform: translateY(-10px);
+      transition: opacity 0.28s var(--ease-out), transform 0.28s var(--ease-out), visibility 0.28s ease;
+      overflow-y: auto;
+    }
+    .mobile-drawer.open {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--hairline);
+    }
+    .mobile-nav-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 56px;
+      border-bottom: 1px solid var(--hairline);
+      font-family: var(--display);
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--ink);
+      transition: color 0.2s ease, padding-left 0.2s var(--ease-out);
+    }
+    .mobile-nav-list a:hover { color: var(--red); padding-left: 6px; }
+    .mobile-drawer-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .mobile-drawer-actions .btn { width: 100%; min-height: 48px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 24px;
+      border-radius: 999px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      letter-spacing: -0.005em;
+      transition: transform 0.2s var(--ease-out), background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.975); }
+    .btn-primary {
+      background: var(--red);
+      color: var(--snow);
+      box-shadow: 0 10px 28px rgba(192, 25, 38, 0.28);
+    }
+    .btn-primary:hover {
+      background: var(--red-deep);
+      transform: translateY(-2px);
+      box-shadow: 0 16px 36px rgba(192, 25, 38, 0.36);
+    }
+    .btn-white {
+      background: var(--snow);
+      color: var(--red-deep);
+      box-shadow: 0 14px 32px rgba(23, 18, 16, 0.2);
+    }
+    .btn-white:hover {
+      background: var(--porcelain);
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      border: 1px solid var(--hairline-strong);
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.88);
+    }
+    .btn-outline:hover {
+      border-color: var(--red);
+      color: var(--red);
+      background: var(--red-tint);
+      transform: translateY(-2px);
+    }
+    .btn-outline-light {
+      border: 1px solid rgba(255, 255, 255, 0.56);
+      color: var(--snow);
+      background: rgba(150, 16, 26, 0.34);
+      backdrop-filter: blur(8px);
+    }
+    .btn-outline-light:hover {
+      border-color: var(--snow);
+      background: rgba(255, 255, 255, 0.2);
+      transform: translateY(-2px);
+    }
+    .btn-sm { min-height: 38px; padding: 0 16px; font-size: 0.8125rem; }
+
+    /* Hero — Full-Bleed Sunlit Edmonton White Christmas */
+    .hero {
+      min-height: 790px;
+      display: flex;
+      align-items: center;
+      padding: 124px 0 88px;
+      background: var(--porcelain);
+    }
+    .hero-media {
+      position: absolute;
+      inset: -6% 0;
+      z-index: 0;
+    }
+    .hero-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: right center;
+      transform: scale(1.015);
+      animation: heroSettle 16s var(--ease-out) forwards;
+    }
+    @keyframes heroSettle {
+      from { transform: scale(1.06); }
+      to { transform: scale(1.0); }
+    }
+    .hero-veil {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background:
+        linear-gradient(90deg, rgba(255, 255, 255, 0.96) 0%, rgba(255, 255, 255, 0.88) 38%, rgba(255, 255, 255, 0.32) 64%, rgba(255, 255, 255, 0.02) 100%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.42) 0%, rgba(255, 255, 255, 0) 24%, rgba(255, 255, 255, 0) 82%, rgba(255, 255, 255, 0.92) 100%);
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+    }
+    .hero h1 {
+      font-family: var(--display);
+      font-size: clamp(3.4rem, 7.2vw, 6.1rem);
+      font-weight: 600;
+      line-height: 0.94;
+      letter-spacing: -0.035em;
+      color: var(--ink);
+      margin-bottom: 18px;
+    }
+    /* Split-Word Curtain Entrance Mask */
+    .word-mask {
+      display: inline-block;
+      overflow: hidden;
+      vertical-align: bottom;
+      padding-bottom: 0.06em;
+    }
+    .word-inner {
+      display: inline-block;
+      transition: transform 0.85s var(--ease-out), opacity 0.7s ease;
+    }
+    .js-motion .word-inner {
+      transform: translateY(108%);
+      opacity: 0;
+    }
+    .js-motion .is-in .word-inner {
+      transform: translateY(0);
+      opacity: 1;
+    }
+
+    .hero-date-line {
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 14px;
+      font-variant-numeric: tabular-nums;
+    }
+    .hero-sub {
+      font-size: var(--text-body);
+      color: var(--ink-body);
+      max-width: 46ch;
+      margin-bottom: 30px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+      margin-bottom: 42px;
+    }
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink);
+      padding: 8px 2px;
+      border-bottom: 1.5px solid var(--hairline-strong);
+      transition: color 0.2s ease, border-color 0.2s ease;
+    }
+    .text-link:hover { color: var(--red); border-color: var(--red); }
+
+    /* Live Countdown Bar */
+    .countdown-strip {
+      display: inline-grid;
+      grid-template-columns: repeat(4, minmax(74px, 90px));
+      gap: 1px;
+      background: var(--hairline);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      max-width: 100%;
+    }
+    .cd-cell {
+      background: rgba(255, 255, 255, 0.94);
+      padding: 14px 10px;
+      text-align: center;
+    }
+    .cd-num {
+      font-size: 1.55rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--red);
+      line-height: 1.1;
+    }
+    .cd-label {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-top: 3px;
+    }
+
+    /* Progressive Entrance & 3D Scroll Unfold Motion */
+    .js-motion [data-enter] {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.72s var(--ease-out), transform 0.72s var(--ease-out);
+    }
+    .js-motion [data-enter].is-in {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .js-motion [data-reveal] {
+      opacity: 0.92;
+      transform: perspective(1200px) translateY(22px) rotateX(4deg);
+      transition: opacity 0.8s var(--ease-out), transform 0.85s var(--ease-out);
+    }
+    .js-motion [data-reveal].is-in {
+      opacity: 1;
+      transform: perspective(1200px) translateY(0) rotateX(0deg);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 50px;
+    }
+    .section-title {
+      font-family: var(--display);
+      font-size: var(--text-heading);
+      font-weight: 600;
+      line-height: 1.04;
+      letter-spacing: -0.025em;
+    }
+    .section-desc {
+      max-width: 50ch;
+      color: var(--ink-body);
+      font-size: var(--text-body);
+    }
+    .scenic-crimson .section-desc { color: rgba(255, 255, 255, 0.96); }
+
+    /* Frosted Glass Panel Surface for Scenic Depth Readability */
+    .glass-surface {
+      background: rgba(255, 255, 255, 0.84);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.78);
+      box-shadow: var(--shadow-soft);
+    }
+
+    /* Screen 2: Apple Keynote Interactive 3D Honeycrisp + Star Halo Stage */
+    .apple-showcase {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .stage-3d-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .stage-3d-shell {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F7F2EA 100%);
+      border: 1px solid rgba(255, 255, 255, 0.9);
+      aspect-ratio: 1 / 1;
+      box-shadow: var(--shadow-lift);
+      cursor: grab;
+      touch-action: pan-y;
+    }
+    .stage-3d-shell:active { cursor: grabbing; }
+    .stage-fallback-img {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.55s ease;
+    }
+    .stage-3d-shell.webgl-ready .stage-fallback-img {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .stage-3d-shell canvas {
+      position: relative;
+      z-index: 1;
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+    }
+    .stage-controls {
+      position: absolute;
+      left: 16px;
+      right: 16px;
+      bottom: 16px;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.35s ease;
+    }
+    .stage-3d-shell.webgl-ready .stage-controls { opacity: 1; }
+    .stage-hint {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--hairline);
+    }
+    .stage-pause-btn {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 36px;
+      padding: 0 14px;
+      border-radius: 999px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink);
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--hairline-strong);
+      transition: border-color 0.2s ease, color 0.2s ease;
+    }
+    .stage-pause-btn:hover { border-color: var(--red); color: var(--red); }
+
+    /* Interactive 3D Camera Preset Bar (Connected Segmented Control) */
+    .preset-bar {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 6px;
+      padding: 6px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--hairline);
+      box-shadow: var(--shadow-soft);
+    }
+    .preset-btn {
+      min-height: 38px;
+      border-radius: 999px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      padding: 0 10px;
+      transition: background 0.22s ease, color 0.22s ease;
+      white-space: nowrap;
+    }
+    .preset-btn:hover { color: var(--red); }
+    .preset-btn[aria-pressed="true"] {
+      background: var(--red);
+      color: var(--snow);
+    }
+
+    .apple-panel {
+      border-radius: var(--radius-lg);
+      padding: 40px 38px;
+    }
+    .apple-title {
+      font-family: var(--display);
+      font-size: clamp(2.8rem, 5.4vw, 4.5rem);
+      font-weight: 600;
+      line-height: 0.96;
+      letter-spacing: -0.03em;
+      color: var(--red);
+      margin-bottom: 18px;
+    }
+    .apple-lead {
+      font-size: var(--text-body);
+      color: var(--ink-body);
+      max-width: 50ch;
+      margin-bottom: 12px;
+    }
+    .apple-note {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+      max-width: 50ch;
+      margin-bottom: 28px;
+    }
+
+    /* Ruled Vitals Ledger */
+    .vitals-ledger {
+      border-top: 1px solid var(--hairline-strong);
+    }
+    .vital-row {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 16px;
+      padding: 15px 0;
+      border-bottom: 1px solid var(--hairline);
+      align-items: baseline;
+    }
+    .vital-label {
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--ink-muted);
+    }
+    .vital-value {
+      font-size: var(--text-body);
+      font-weight: 600;
+      color: var(--ink);
+    }
+    .vital-detail {
+      display: block;
+      font-size: var(--text-sm);
+      font-weight: 400;
+      color: var(--ink-body);
+      margin-top: 2px;
+    }
+    .status-note {
+      color: var(--red);
+      font-weight: 600;
+      font-size: var(--text-sm);
+    }
+
+    /* Full-Width Scroll-Scrubbed 3D Tabletop Potluck Gallery */
+    .potluck-gallery-wrap {
+      perspective: 1400px;
+      margin-bottom: 60px;
+    }
+    .potluck-gallery {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 4px solid rgba(255, 255, 255, 0.92);
+      box-shadow: var(--shadow-lift);
+      aspect-ratio: 16 / 9;
+      max-height: 550px;
+      width: 100%;
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+    .potluck-gallery img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.9s var(--ease-out);
+    }
+    .potluck-gallery:hover img { transform: scale(1.03); }
+
+    /* Magnetic 3D Interactive Card Tilt */
+    [data-tilt] {
+      transform-style: preserve-3d;
+      will-change: transform;
+    }
+
+    /* Architectural 4-Column Schedule Timeline */
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+    .time-step-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      border-radius: var(--radius-md);
+      padding: 30px 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: var(--shadow-soft);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s var(--ease-out);
+    }
+    .time-step-card:hover {
+      border-color: var(--red-border);
+      box-shadow: var(--shadow-lift);
+      transform: translateY(-3px);
+    }
+    .time-step-card.finale {
+      background: linear-gradient(155deg, var(--red) 0%, var(--red-deep) 100%);
+      border-color: var(--red);
+      color: var(--snow);
+      box-shadow: 0 22px 52px rgba(192, 25, 38, 0.28);
+    }
+    .time-val {
+      font-family: var(--display);
+      font-size: 1.8rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--red);
+      line-height: 1.1;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--hairline);
+    }
+    .time-step-card.finale .time-val {
+      color: var(--snow);
+      border-bottom-color: var(--white-hairline);
+    }
+    .time-step-card h3 {
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .time-step-card p {
+      font-size: var(--text-sm);
+      color: var(--ink-body);
+    }
+    .time-step-card.finale h3 { color: var(--snow); }
+    .time-step-card.finale p { color: rgba(255, 255, 255, 0.92); }
+
+    /* Scoring, Tasting Pad, Prizes & Quotes */
+    .scoring-layout {
+      display: grid;
+      grid-template-columns: 1.16fr 0.84fr;
+      gap: 36px;
+      align-items: start;
+    }
+    .criteria-card-shell {
+      border-radius: var(--radius-lg);
+      padding: 12px 32px;
+    }
+    .criteria-row {
+      display: grid;
+      grid-template-columns: 92px 1fr;
+      gap: 24px;
+      padding: 24px 0;
+      border-bottom: 1px solid var(--hairline);
+      align-items: start;
+    }
+    .criteria-row:last-child { border-bottom: none; }
+    .score-num {
+      font-family: var(--display);
+      font-size: 1.85rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--red);
+      line-height: 1;
+    }
+    .score-unit {
+      display: block;
+      font-family: var(--sans);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+    .criteria-row h3 {
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 6px;
+    }
+    .criteria-row p {
+      font-size: var(--text-body);
+      color: var(--ink-body);
+    }
+    .score-meter {
+      height: 3px;
+      background: var(--porcelain-deep);
+      border-radius: 999px;
+      margin-top: 14px;
+      overflow: hidden;
+    }
+    .score-meter-fill {
+      height: 100%;
+      width: 100%;
+      background: linear-gradient(90deg, var(--red), #D4A145);
+      transform: scaleX(0.2);
+      transform-origin: left center;
+      transition: transform 0.9s var(--ease-out);
+    }
+    .is-in .score-meter-fill,
+    .no-js-meter .score-meter-fill { transform: scaleX(1); }
+
+    .scorecard-box {
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+    }
+    .scorecard-box h3 {
+      font-family: var(--display);
+      font-size: 2rem;
+      font-weight: 600;
+      line-height: 1.1;
+      margin-bottom: 12px;
+      color: var(--ink);
+    }
+    .scorecard-box p {
+      font-size: var(--text-body);
+      color: var(--ink-body);
+      margin-bottom: 18px;
+    }
+    .rule-note {
+      font-size: var(--text-sm);
+      color: var(--ink-body);
+      background: var(--snow);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-sm);
+      padding: 16px 18px;
+      margin: 18px 0 24px;
+    }
+    .rule-note strong { color: var(--ink); }
+    .darcy-note {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+      margin-top: 14px;
+    }
+
+    /* Interactive Party-Night Tasting Pad */
+    .tasting-pad {
+      margin-top: 40px;
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+    }
+    .tasting-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .tasting-head h3 {
+      font-family: var(--display);
+      font-size: 1.9rem;
+      font-weight: 600;
+      line-height: 1.1;
+    }
+    .tasting-head p {
+      font-size: var(--text-sm);
+      color: var(--ink-body);
+      max-width: 58ch;
+      margin-top: 6px;
+    }
+    .tasting-count {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--red);
+    }
+    .tasting-form {
+      display: grid;
+      grid-template-columns: 1.6fr 0.75fr auto;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .field-input, .field-select {
+      min-height: 46px;
+      background: var(--snow);
+      border: 1px solid var(--hairline-strong);
+      border-radius: var(--radius-sm);
+      color: var(--ink);
+      font-family: var(--sans);
+      font-size: var(--text-sm);
+      padding: 0 14px;
+      transition: border-color 0.2s ease;
+    }
+    .field-input::placeholder { color: var(--ink-muted); }
+    .field-input:focus, .field-select:focus { border-color: var(--red); }
+    .tasting-list { display: flex; flex-direction: column; gap: 10px; }
+    .dish-row {
+      background: var(--snow);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: grid;
+      grid-template-columns: 1.3fr repeat(3, minmax(76px, 100px)) auto auto;
+      gap: 12px;
+      align-items: center;
+    }
+    .dish-row.voted { border-color: var(--holly); background: var(--holly-tint); }
+    .dish-title { font-weight: 700; font-size: var(--text-body); color: var(--ink); }
+    .dish-cat { font-size: 0.8125rem; font-weight: 600; color: var(--red); }
+    .dish-score-field { display: flex; flex-direction: column; gap: 4px; }
+    .dish-score-field label { font-size: 0.8125rem; font-weight: 600; color: var(--ink-muted); }
+    .dish-score-field input {
+      width: 100%;
+      min-height: 38px;
+      background: var(--porcelain);
+      border: 1px solid var(--hairline-strong);
+      border-radius: var(--radius-sm);
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      font-size: var(--text-sm);
+      text-align: center;
+      padding: 4px;
+    }
+    .dish-total {
+      font-variant-numeric: tabular-nums;
+      font-size: var(--text-body);
+      font-weight: 700;
+      color: var(--red);
+      padding: 8px 12px;
+      text-align: center;
+      min-width: 66px;
+    }
+    .dish-actions { display: flex; align-items: center; gap: 8px; }
+    .dish-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--ink-body);
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hairline);
+      cursor: pointer;
+    }
+    .dish-check input { accent-color: var(--holly); width: 15px; height: 15px; }
+    .dish-remove {
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--hairline);
+      color: var(--ink-muted);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .dish-remove:hover { color: var(--red); border-color: var(--red); }
+    .tasting-empty {
+      font-size: var(--text-sm);
+      color: var(--ink-muted);
+      padding: 18px;
+      background: var(--snow);
+      border: 1px dashed var(--hairline-strong);
+      border-radius: var(--radius-md);
+      text-align: center;
+    }
+
+    /* Interactive 3D Trophy Showcase + Prizes */
+    .trophy-prizes-layout {
+      display: grid;
+      grid-template-columns: 0.94fr 1.06fr;
+      gap: 32px;
+      margin-top: 44px;
+      align-items: stretch;
+    }
+    .trophy-stage-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 38%, #FFFFFF 0%, #F7F1E6 100%);
+      border: 1px solid rgba(255, 255, 255, 0.92);
+      box-shadow: var(--shadow-lift);
+      min-height: 440px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      cursor: grab;
+      touch-action: pan-y;
+    }
+    .trophy-stage-card:active { cursor: grabbing; }
+    .trophy-stage-card canvas {
+      position: absolute !important;
+      inset: 0;
+      z-index: 1;
+      width: 100% !important;
+      height: 100% !important;
+      display: block;
+    }
+    .trophy-fallback {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 28px;
+      text-align: center;
+      color: var(--brass);
+      background: radial-gradient(circle at 50% 42%, #FFFFFF 0%, #F7F1E6 100%);
+      transition: opacity 0.55s ease;
+    }
+    .trophy-stage-card.webgl-ready .trophy-fallback {
+      opacity: 0;
+      pointer-events: none;
+    }
+    .trophy-controls {
+      position: relative;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 16px;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.35s ease;
+    }
+    .trophy-stage-card.webgl-ready .trophy-controls { opacity: 1; }
+    .trophy-controls button { pointer-events: auto; }
+    .prizes-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      justify-content: space-between;
+    }
+    .prize-card {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      border-radius: var(--radius-md);
+      padding: 26px 26px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease;
+    }
+    .prize-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); }
+    .prize-card.featured {
+      background: linear-gradient(155deg, var(--red) 0%, var(--red-deep) 100%);
+      border-color: var(--red);
+      color: var(--snow);
+    }
+    .prize-role {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 6px;
+    }
+    .prize-card.featured .prize-role { color: var(--brass-light); }
+    .prize-card h3.prize-title {
+      font-family: var(--display);
+      font-size: 1.65rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .prize-card p { font-size: var(--text-sm); color: var(--ink-body); }
+    .prize-card.featured p { color: rgba(255, 255, 255, 0.92); }
+
+    .quotes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-top: 40px;
+    }
+    .quote-card {
+      background: rgba(255, 255, 255, 0.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      border-radius: var(--radius-md);
+      padding: 28px 26px;
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .quote-card blockquote {
+      font-family: var(--display);
+      font-size: 1.42rem;
+      font-style: italic;
+      line-height: 1.32;
+      color: var(--ink);
+    }
+    .quote-author {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--red);
+    }
+
+    /* Full-Bleed Scenic Crimson Bokeh Photo Wall */
+    .photo-wall-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .wall-steps {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      margin: 26px 0 32px;
+    }
+    .wall-steps li {
+      display: flex;
+      gap: 14px;
+      font-size: var(--text-body);
+      color: rgba(255, 255, 255, 0.96);
+      align-items: flex-start;
+    }
+    .step-circle {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.48);
+      color: var(--snow);
+      font-size: 0.8125rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .qr-card {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      color: var(--ink);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      text-align: center;
+      max-width: 320px;
+      width: 100%;
+      margin: 0 auto;
+      box-shadow: 0 28px 64px rgba(84, 8, 14, 0.42);
+    }
+    .qr-card img {
+      width: 210px;
+      height: 210px;
+      margin: 0 auto 16px;
+      border-radius: var(--radius-sm);
+    }
+    .qr-card h3 {
+      font-family: var(--display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+    .qr-card p { font-size: var(--text-sm); color: var(--ink-muted); font-weight: 600; }
+
+    /* Interactive 3D Orbiting Polaroid Wall Preview */
+    .polaroid-3d-stage {
+      margin-top: 52px;
+      perspective: 1100px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 22px;
+    }
+    .polaroid-carousel {
+      position: relative;
+      width: 230px;
+      height: 250px;
+      transform-style: preserve-3d;
+      animation: polaroidOrbit 26s linear infinite;
+    }
+    .polaroid-carousel:hover,
+    .polaroid-carousel.paused {
+      animation-play-state: paused;
+    }
+    @keyframes polaroidOrbit {
+      from { transform: rotateX(-5deg) rotateY(0deg); }
+      to { transform: rotateX(-5deg) rotateY(360deg); }
+    }
+    .polaroid-card {
+      position: absolute;
+      inset: 0;
+      background: var(--snow);
+      padding: 12px 12px 34px;
+      border-radius: 6px;
+      box-shadow: 0 22px 48px rgba(72, 6, 12, 0.42);
+      transform: rotateY(calc(var(--i) * 90deg)) translateZ(220px);
+      backface-visibility: visible;
+      transition: box-shadow 0.3s ease;
+    }
+    .polaroid-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 3px;
+    }
+    .polaroid-controls {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Allergies & Guest Guide Over Winter Hall */
+    .allergy-banner {
+      background: rgba(253, 242, 243, 0.95);
+      backdrop-filter: blur(14px);
+      border: 1.5px solid var(--red-border);
+      border-radius: var(--radius-lg);
+      padding: 32px 36px;
+      margin-bottom: 36px;
+      box-shadow: var(--shadow-soft);
+    }
+    .allergy-header {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: var(--red-deep);
+      margin-bottom: 10px;
+    }
+    .allergy-header .ico { margin-top: 7px; }
+    .allergy-banner h3 {
+      font-family: var(--display);
+      font-size: 1.85rem;
+      font-weight: 600;
+      color: var(--red-deep);
+    }
+    .allergy-banner p {
+      font-size: var(--text-body);
+      color: var(--ink-body);
+      max-width: 78ch;
+    }
+    .allergy-good {
+      display: inline-block;
+      color: var(--holly);
+      font-weight: 700;
+    }
+
+    .faq-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+    .faq-item {
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.82);
+      border-radius: var(--radius-md);
+      padding: 30px 28px;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.25s var(--ease-out), box-shadow 0.25s ease;
+    }
+    .faq-item:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+    .faq-item h3 {
+      font-family: var(--display);
+      font-size: 1.65rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 10px;
+    }
+    .faq-item p {
+      font-size: var(--text-body);
+      color: var(--ink-body);
+    }
+    .faq-item p + p { margin-top: 10px; }
+
+    /* Interactive 180° Flippable 3D Foil Letterpress Invitation Card */
+    .invite-hub {
+      display: grid;
+      grid-template-columns: 1.04fr 0.96fr;
+      gap: 52px;
+      align-items: center;
+    }
+    .invite-copy-box {
+      border-radius: var(--radius-lg);
+      padding: 40px 36px;
+    }
+    .invite-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+    .invite-3d-wrap {
+      perspective: 1200px;
+    }
+    .flip-scene {
+      position: relative;
+      width: 100%;
+      transform-style: preserve-3d;
+      transition: transform 0.82s var(--ease-out);
+      cursor: pointer;
+    }
+    .flip-scene.flipped {
+      transform: rotateY(180deg);
+    }
+    .letterpress-card {
+      position: relative;
+      background: var(--snow);
+      color: var(--ink);
+      border-radius: var(--radius-md);
+      padding: 40px 32px;
+      text-align: center;
+      border: 6px double var(--red);
+      box-shadow: var(--shadow-lift);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      overflow: hidden;
+    }
+    .letterpress-back {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(155deg, var(--red) 0%, var(--red-deep) 100%);
+      color: var(--snow);
+      border: 6px double rgba(255, 241, 208, 0.72);
+      transform: rotateY(180deg);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      padding: 36px 28px;
+    }
+    .letterpress-back h3 {
+      font-family: var(--display);
+      font-size: 1.75rem;
+      color: var(--snow);
+    }
+    .letterpress-back ul {
+      list-style: none;
+      text-align: left;
+      width: 100%;
+      max-width: 340px;
+      font-size: var(--text-sm);
+      line-height: 1.65;
+      color: rgba(255, 255, 255, 0.94);
+    }
+    .letterpress-back li {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .letterpress-back li:last-child { border-bottom: none; }
+    .letterpress-sheen {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(circle at var(--mx, 50%) var(--my, 30%), rgba(217, 177, 95, 0.24) 0%, transparent 56%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .flip-scene:hover .letterpress-sheen { opacity: 1; }
+    .invite-crest {
+      width: 24px;
+      height: 24px;
+      margin: 0 auto 12px;
+      fill: var(--red);
+    }
+    .letterpress-card .inv-top {
+      font-size: 0.8125rem;
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 8px;
+    }
+    .letterpress-card h3.inv-heading {
+      font-family: var(--display);
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1.04;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .letterpress-card .inv-meta {
+      font-size: var(--text-sm);
+      color: var(--ink-body);
+      margin: 16px 0;
+      padding: 16px 0;
+      border-top: 1px solid var(--red-border);
+      border-bottom: 1px solid var(--red-border);
+      line-height: 1.65;
+    }
+    .letterpress-card .inv-foot {
+      font-family: var(--display);
+      font-style: italic;
+      font-size: 1.08rem;
+      color: var(--brass);
+    }
+    .flip-btn-wrap {
+      display: flex;
+      justify-content: center;
+      margin-top: 14px;
+    }
+
+    /* Footer */
+    footer {
+      position: relative;
+      z-index: 2;
+      background: var(--snow);
+      border-top: 1px solid var(--hairline);
+      padding: 44px 0 56px;
+      color: var(--ink-muted);
+      font-size: var(--text-sm);
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .footer-brand { display: flex; align-items: center; gap: 10px; }
+    .footer-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-weight: 600; }
+    .footer-links a:hover, .footer-links button:hover { color: var(--red); }
+
+    /* Modals */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(23, 18, 16, 0.56);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 250;
+      display: none;
+      align-items: flex-start;
+      justify-content: center;
+      overflow-y: auto;
+      padding: 20px;
+    }
+    .overlay.open { display: flex; }
+    .modal {
+      background: var(--snow);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius-lg);
+      max-width: 580px;
+      width: 100%;
+      margin: auto;
+      padding: 36px 32px;
+      position: relative;
+      box-shadow: var(--shadow-lift);
+    }
+    .modal-close {
+      position: absolute;
+      top: 16px; right: 16px;
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--hairline-strong);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--ink);
+      font-size: 1.25rem;
+      transition: border-color 0.2s, color 0.2s, background 0.2s;
+    }
+    .modal-close:hover { border-color: var(--red); color: var(--red); background: var(--red-tint); }
+    .checklist-progress {
+      font-size: var(--text-sm);
+      font-weight: 700;
+      color: var(--red);
+      margin-bottom: 10px;
+    }
+    .checklist-item {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--hairline);
+      font-size: var(--text-sm);
+      color: var(--ink-body);
+      cursor: pointer;
+    }
+    .checklist-item input { margin-top: 3px; accent-color: var(--red); width: 16px; height: 16px; flex-shrink: 0; }
+    .checklist-item.checked span { color: var(--ink-muted); text-decoration: line-through; }
+
+    .toast {
+      position: fixed;
+      bottom: 24px; left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: var(--snow);
+      font-weight: 600;
+      font-size: var(--text-sm);
+      padding: 12px 22px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-lift);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s var(--ease-out);
+      z-index: 350;
+      max-width: calc(100vw - 32px);
+      white-space: normal;
+      text-align: center;
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 1140px) {
+      .nav-links, .nav-review-desktop, .snow-toggle { display: none; }
+      .menu-toggle { display: inline-flex; }
+    }
+    @media (max-width: 980px) {
+      .apple-showcase, .scoring-layout, .trophy-prizes-layout, .photo-wall-grid, .invite-hub { grid-template-columns: 1fr; }
+      .timeline { grid-template-columns: repeat(2, 1fr); }
+      .quotes-grid, .faq-grid { grid-template-columns: 1fr; }
+      .trophy-stage-card { min-height: 360px; }
+      .polaroid-card { transform: rotateY(calc(var(--i) * 90deg)) translateZ(165px); }
+      .dish-row { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .dish-row > :first-child { grid-column: 1 / -1; }
+      .dish-total { grid-column: 1 / 2; min-width: 0; text-align: left; padding: 8px 0; }
+      .dish-actions { grid-column: 2 / -1; justify-content: flex-end; }
+    }
+    @media (max-width: 600px) {
+      .container { padding: 0 20px; }
+      section { padding: 88px 0 72px; scroll-margin-top: 78px; }
+      .nav-inner { gap: 10px; min-width: 0; }
+      .brand { font-size: clamp(1rem, 4.3vw, 1.18rem); gap: 6px; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+      .brand .star-crest { width: 15px; height: 15px; }
+      .nav-actions { gap: 8px; flex-shrink: 0; }
+      .nav-actions .btn-sm { padding: 0 12px; min-height: 36px; font-size: 0.78rem; }
+      .menu-toggle { flex-shrink: 0; width: 42px; height: 42px; }
+      .hero { min-height: 680px; padding: 112px 0 56px; align-items: flex-end; }
+      .hero-media img { object-position: 72% center; }
+      .hero-veil {
+        background: linear-gradient(180deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.88) 46%, rgba(255, 255, 255, 0.98) 100%);
+      }
+      .hero-actions { flex-direction: column; align-items: stretch; gap: 12px; }
+      .hero-actions .btn { width: 100%; }
+      .text-link { justify-content: center; }
+      .countdown-strip { display: grid; grid-template-columns: repeat(4, 1fr); width: 100%; }
+      .cd-num { font-size: 1.35rem; }
+      .apple-panel, .criteria-card-shell, .scorecard-box, .tasting-pad, .allergy-banner, .invite-copy-box { padding: 26px 20px; }
+      .preset-bar { grid-template-columns: repeat(2, 1fr); border-radius: var(--radius-md); }
+      .vital-row { grid-template-columns: 1fr; gap: 4px; }
+      .timeline { grid-template-columns: 1fr; }
+      .criteria-row { grid-template-columns: 1fr; gap: 10px; }
+      .tasting-form { grid-template-columns: 1fr; }
+      .invite-actions { flex-direction: column; }
+      .invite-actions .btn { width: 100%; }
+      .modal { padding: 28px 20px; }
+    }
+    @media (max-width: 440px) {
+      .nav-invite-cta { display: none; }
+      .stage-controls { left: 10px; right: 10px; bottom: 10px; gap: 8px; }
+      .stage-hint, .stage-pause-btn { font-size: 0.75rem; padding: 5px 10px; min-height: 32px; white-space: nowrap; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-media img { animation: none; transform: none; }
+      .js-motion [data-enter],
+      .js-motion [data-reveal],
+      .js-motion .word-inner {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .score-meter-fill { transform: scaleX(1) !important; transition: none !important; }
+      .polaroid-carousel { animation: none !important; width: 100%; height: auto; display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+      .polaroid-card { position: static; transform: none !important; height: 200px; }
+      *, *::before, *::after { transition-duration: 0.01ms !important; }
+    }
+
+    @media print {
+      body { background: #FFFFFF !important; color: #171210 !important; }
+      body > *:not(#inviteModal) { display: none !important; }
+      #inviteModal {
+        position: static !important;
+        display: block !important;
+        background: #FFFFFF !important;
+        padding: 0 !important;
+      }
+      #inviteModal .modal {
+        max-width: 100% !important;
+        max-height: none !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+      }
+      #inviteModal .modal > *:not(.letterpress-card) { display: none !important; }
+      #inviteModal .letterpress-card {
+        box-shadow: none !important;
+        margin: 0 auto !important;
+        max-width: 560px !important;
+        padding: 48px 40px !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="nav" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <svg class="star-crest" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.1 9.1 21.5 11.2 14.1 13.3 12 22.5 9.9 13.3 2.5 11.2 9.9 9.1Z"/></svg>
+        Christmas Iron Chef <span class="brand-year">2026</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#ingredient">Apples 3D</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#scoring">Scorecard</a>
+        <a href="#photowall">Photo Wall</a>
+        <a href="#faq">Allergies &amp; FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="snow-toggle" id="snowToggle" type="button" aria-pressed="true" aria-label="Pause or resume festive winter flurry">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/></svg>
+          <span id="snowToggleLabel">Flurry: On</span>
+        </button>
+        <button class="btn btn-outline btn-sm nav-review-desktop" type="button" onclick="openModal('reviewModal')" id="navReviewBtn">Review List (6)</button>
+        <button class="btn btn-primary btn-sm nav-invite-cta" type="button" onclick="openModal('inviteModal')">Guest Invite</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" inert>
+    <nav class="mobile-nav-list" aria-label="Mobile navigation">
+      <a href="#ingredient" class="mobile-nav-link"><span>Secret Ingredient: Apples</span></a>
+      <a href="#schedule" class="mobile-nav-link"><span>Evening Schedule</span></a>
+      <a href="#scoring" class="mobile-nav-link"><span>Scorecard &amp; Tasting Pad</span></a>
+      <a href="#photowall" class="mobile-nav-link"><span>Live Photo Wall</span></a>
+      <a href="#faq" class="mobile-nav-link"><span>Allergies &amp; Guest Guide</span></a>
+      <a href="#invite" class="mobile-nav-link"><span>Share Invite &amp; Calendar</span></a>
+    </nav>
+    <div class="mobile-drawer-actions">
+      <button class="btn btn-primary" type="button" onclick="closeMobileNav(false); openModal('inviteModal');">View Digital Invite</button>
+      <button class="btn btn-outline" type="button" onclick="closeMobileNav(false); openModal('reviewModal');" id="mobileReviewBtn">Darcy &amp; Janelle Review List (6)</button>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero: Sunlit Edmonton White Christmas -->
+    <section class="hero" id="top">
+      <div class="hero-media">
+        <img src="assets/hero-christmas-white.jpg" data-parallax="0.16" alt="Sunlit white Christmas family potluck table with apple galette, crimson apples, holly sprigs, and a glowing tree" />
+      </div>
+      <div class="hero-veil" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-content">
+          <h1 data-enter>
+            <span class="word-mask"><span class="word-inner" style="transition-delay: 40ms;">Christmas</span></span>
+            <br />
+            <span class="word-mask"><span class="word-inner" style="transition-delay: 140ms;">Iron</span></span>
+            <span class="word-mask"><span class="word-inner" style="transition-delay: 220ms;">Chef</span></span>
+          </h1>
+          <p class="hero-date-line" data-enter style="transition-delay: 240ms;">20-Year Family Tradition · Saturday, December 19, 2026 · Edmonton</p>
+          <p class="hero-sub" data-enter style="transition-delay: 300ms;">
+            Twenty years around the holiday table, stepped up into a hall for 2026. Doors open at 3:30 PM for secret ingredient Apples, a draw for judges, popular vote, and karaoke.
+          </p>
+          <div class="hero-actions" data-enter style="transition-delay: 360ms;">
+            <button class="btn btn-primary" type="button" onclick="openModal('inviteModal')">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              View Digital Invite
+            </button>
+            <a class="text-link" href="https://docs.google.com/forms/d/e/1FAIpQLSfnu44alYUvcIrPd6yk5sBDnRKGZErEyT8GJRLJxAzapvp46w/viewform?usp=sharing&ouid=102992111113609336954" target="_blank" rel="noopener">
+              Open Live Scorecard
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="text-link" href="#photowall">Day-Of Photo Wall</a>
+          </div>
+          <div class="countdown-strip" aria-label="Countdown to Christmas Iron Chef 2026" data-enter style="transition-delay: 420ms;">
+            <div class="cd-cell"><div class="cd-num" id="cd-days">--</div><div class="cd-label">Days</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cd-hours">--</div><div class="cd-label">Hours</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cd-mins">--</div><div class="cd-label">Mins</div></div>
+            <div class="cd-cell"><div class="cd-num" id="cd-secs">--</div><div class="cd-label">Secs</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 2: Interactive 3D Honeycrisp Apple + Star Halo + Camera Presets -->
+    <section id="ingredient">
+      <div class="section-bg">
+        <img src="assets/bg-frost-linen-botanical.jpg" data-parallax="0.14" alt="" aria-hidden="true" />
+      </div>
+      <div class="section-veil veil-linen" aria-hidden="true"></div>
+      <div class="container">
+        <div class="apple-showcase">
+          <div class="stage-3d-wrap" data-reveal>
+            <div class="stage-3d-shell" id="apple3dStage">
+              <img class="stage-fallback-img" src="assets/apple-studio-white.jpg" alt="Gleaming crimson Honeycrisp apple with green leaf and winter holly berries on white marble" />
+              <div class="stage-controls">
+                <span class="stage-hint" id="stageHint">Drag to spin 3D centerpiece</span>
+                <button class="stage-pause-btn" id="pause3dBtn" type="button" aria-pressed="false">Pause 3D</button>
+              </div>
+            </div>
+            <div class="preset-bar" role="group" aria-label="3D camera views">
+              <button class="preset-btn" type="button" data-preset="hero" aria-pressed="true">Hero View</button>
+              <button class="preset-btn" type="button" data-preset="crown" aria-pressed="false">Crown &amp; Leaf</button>
+              <button class="preset-btn" type="button" data-preset="orbit" aria-pressed="false">Star Orbit</button>
+              <button class="preset-btn" type="button" data-preset="celebrate" aria-pressed="false">Celebrate</button>
+            </div>
+          </div>
+
+          <div class="apple-panel glass-surface" data-reveal style="transition-delay: 90ms;">
+            <h2 class="apple-title">Secret Ingredient: Apples</h2>
+            <p class="apple-lead">
+              Every competition dish must feature apples: baked into pastry, roasted beside savoury meats, glazed, spiced, or served fresh alongside your creation.
+            </p>
+            <p class="apple-note">
+              Last year's 2025 secret ingredient was Lemon. Small tasting portions work best so all ~40 guests can sample and score your dish.
+            </p>
+
+            <div class="vitals-ledger">
+              <div class="vital-row">
+                <div class="vital-label">Date &amp; Doors</div>
+                <div class="vital-value">
+                  Saturday, December 19 · 3:30 PM
+                  <span class="vital-detail">Competition and judging start promptly at 4:30 PM.</span>
+                </div>
+              </div>
+              <div class="vital-row">
+                <div class="vital-label">Hall Venue</div>
+                <div class="vital-value">
+                  Edmonton Hall <span class="status-note">(Address TBC with Janelle)</span>
+                  <span class="vital-detail">Plenty of easy parking right on site. Map links will post once confirmed.</span>
+                </div>
+              </div>
+              <div class="vital-row">
+                <div class="vital-label">Expected Guests</div>
+                <div class="vital-value">
+                  About 40 family &amp; friends
+                  <span class="vital-detail">Bite-sized portions let everyone taste every entry on the table.</span>
+                </div>
+              </div>
+              <div class="vital-row">
+                <div class="vital-label">Dress Code</div>
+                <div class="vital-value">
+                  Casual
+                  <span class="vital-detail">Come comfortable and ready to celebrate 20 years together.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 3: Sunlit Winter Hall Backdrop + Potluck Spread & Evening Run-of-Show -->
+    <section id="schedule">
+      <div class="section-bg">
+        <img src="assets/bg-winter-hall-bokeh.jpg" data-parallax="0.16" alt="" aria-hidden="true" />
+      </div>
+      <div class="section-veil veil-hall" aria-hidden="true"></div>
+      <div class="container">
+        <div class="potluck-gallery-wrap">
+          <div class="potluck-gallery" id="potluck3dFrame" data-reveal>
+            <img src="assets/potluck-spread-white.jpg" alt="Bright overhead Christmas potluck spread on white linen and crimson runner with mini apple hand pies, pork apple crostini, and baked apple crumbles" />
+          </div>
+        </div>
+
+        <div class="section-head">
+          <h2 class="section-title">The Night, Course by Course</h2>
+          <p class="section-desc">
+            Doors open at 3:30 PM and the showdown begins at 4:30 PM. Arrive early so your apple dish is logged on the digital scorecard before tasting opens.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="time-step-card" data-reveal data-tilt>
+            <div class="time-val">3:30 PM</div>
+            <h3>Arrival &amp; Setup</h3>
+            <p>Easy parking at the hall. Set out your dish, add an allergen note if needed, and get logged on the scoring sheet before 4:30 PM. Bring a serving utensil if you can.</p>
+          </article>
+          <article class="time-step-card" data-reveal data-tilt style="transition-delay: 70ms;">
+            <div class="time-val">4:30 PM</div>
+            <h3>Draw for Judges &amp; Tasting</h3>
+            <p>The competition starts with a live draw for judges alongside the full popular vote. Pitch your dish with 60 seconds of unbashful boasting and score from your phone.</p>
+          </article>
+          <article class="time-step-card" data-reveal data-tilt style="transition-delay: 140ms;">
+            <div class="time-val">Evening</div>
+            <h3>Scoring &amp; Prizes</h3>
+            <p>Both Judges' Draw and Popular Vote scores are tallied to crown our 2026 champions: Overall Winner, Best Savoury Dish, and Best Sweet Dish for our 20th-year celebration.</p>
+          </article>
+          <article class="time-step-card finale" data-reveal data-tilt style="transition-delay: 210ms;">
+            <div class="time-val">Finale</div>
+            <h3>Karaoke, Tree &amp; Carols</h3>
+            <p>Cap off the evening with our karaoke machine, joyful Christmas carols, and family fellowship around the holiday hall after the culinary showdown.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 4: Draw for Judges, Popular Vote, Tasting Pad & Prizes -->
+    <section id="scoring">
+      <div class="section-bg">
+        <img src="assets/bg-scoring-crystal.jpg" data-parallax="0.14" alt="" aria-hidden="true" />
+      </div>
+      <div class="section-veil veil-linen" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Draw for Judges &amp; Popular Vote</h2>
+          <p class="section-desc">
+            Two ways to win in 2026: a live draw for judges plus a full popular vote scored right from your phone with no app download required.
+          </p>
+        </div>
+
+        <div class="scoring-layout">
+          <div class="criteria-card-shell glass-surface" data-reveal>
+            <div class="criteria-row">
+              <div class="score-num">0–10<span class="score-unit">points</span></div>
+              <div>
+                <h3>Taste</h3>
+                <p>10 is the best. Every year the potluck table is packed with standout apple dishes. Let your tastebuds decide.</p>
+                <div class="score-meter" aria-hidden="true"><div class="score-meter-fill"></div></div>
+              </div>
+            </div>
+            <div class="criteria-row">
+              <div class="score-num">0–10<span class="score-unit">points</span></div>
+              <div>
+                <h3>Presentation &amp; 60-Second Pitch</h3>
+                <p>How good your dish looks and how well you sell it. Unbashful boasting is encouraged. Keep your pitch around 60 seconds; fun and flair are rewarded.</p>
+                <div class="score-meter" aria-hidden="true"><div class="score-meter-fill" style="transition-delay: 120ms;"></div></div>
+              </div>
+            </div>
+            <div class="criteria-row">
+              <div class="score-num">0–10<span class="score-unit">points</span></div>
+              <div>
+                <h3>Originality</h3>
+                <p>Creativity in the eye of the beholder: unique apple pairings, bold colours, rare recipes, or dishes from other cultures. Have fun with it.</p>
+                <div class="score-meter" aria-hidden="true"><div class="score-meter-fill" style="transition-delay: 240ms;"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="scorecard-box glass-surface" data-reveal style="transition-delay: 80ms;">
+            <h3>Cast Your Vote</h3>
+            <p>Submit one quick form for each dish you taste. No phone handy? House screens will be set up at the hall for scoring.</p>
+            <div class="rule-note">
+              <strong>Fairness Rules:</strong> Made a typo? Just re-submit for that dish; only your <em>latest</em> entry counts. Only guests who taste a dish may score it. (If portions are large, we may switch from total score to average score.)
+            </div>
+            <a class="btn btn-primary" style="width:100%;" href="https://docs.google.com/forms/d/e/1FAIpQLSfnu44alYUvcIrPd6yk5sBDnRKGZErEyT8GJRLJxAzapvp46w/viewform?usp=sharing&ouid=102992111113609336954" target="_blank" rel="noopener">
+              Open Live Scorecard Form
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <p class="darcy-note">Note for Darcy &amp; Janelle: clear or duplicate 2025 Google Form responses before Dec 19.</p>
+          </aside>
+        </div>
+
+        <!-- Interactive Party-Night Tasting Pad -->
+        <div class="tasting-pad glass-surface" id="tastingPad" data-reveal>
+          <div class="tasting-head">
+            <div>
+              <h3>My Party-Night Tasting Pad</h3>
+              <p>Keep track of every apple dish you sample right on your phone (saved locally in your browser), tally your 30-point notes, and check them off once submitted on the Google Form.</p>
+            </div>
+            <span class="tasting-count" id="tastingSummary">0 Dishes Tracked</span>
+          </div>
+          <form class="tasting-form" id="tastingForm">
+            <input type="text" class="field-input" id="dishNameInput" placeholder="Add an apple dish..." aria-label="Dish name" required />
+            <select class="field-select" id="dishCatInput" aria-label="Dish category">
+              <option value="Savoury">Savoury</option>
+              <option value="Sweet">Sweet</option>
+            </select>
+            <button type="submit" class="btn btn-primary">Add Dish</button>
+          </form>
+          <div class="tasting-list" id="tastingList"></div>
+        </div>
+
+        <!-- Interactive 3D Golden Trophy & Championship Prizes -->
+        <div class="trophy-prizes-layout">
+          <div class="trophy-stage-card" id="trophy3dStage" data-reveal>
+            <div class="trophy-fallback" aria-hidden="true">
+              <svg style="width:64px;height:64px;stroke:var(--brass);fill:none;stroke-width:1.4;" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              <strong style="font-family:var(--display);font-size:1.45rem;color:var(--ink);">2026 Championship Cup</strong>
+            </div>
+            <div class="trophy-controls">
+              <button class="btn btn-primary btn-sm" id="celebrateTrophyBtn" type="button">Celebrate Trophy Spin</button>
+              <button class="stage-pause-btn" id="pauseTrophyBtn" type="button" aria-pressed="false">Pause 3D</button>
+            </div>
+          </div>
+
+          <div class="prizes-stack">
+            <div class="prize-card featured" data-reveal data-tilt>
+              <div class="prize-role">Grand Honour</div>
+              <h3 class="prize-title">Overall Winner</h3>
+              <p>Earns the ultimate culinary power: you choose next year's 2027 Secret Ingredient.</p>
+            </div>
+            <div class="prize-card" data-reveal data-tilt style="transition-delay: 80ms;">
+              <div class="prize-role">Category Award</div>
+              <h3 class="prize-title">Best Savoury Dish</h3>
+              <p>A fun holiday gift, culinary glory, and immense family bragging rights.</p>
+            </div>
+            <div class="prize-card" data-reveal data-tilt style="transition-delay: 160ms;">
+              <div class="prize-role">Category Award</div>
+              <h3 class="prize-title">Best Sweet Dish</h3>
+              <p>A fun holiday gift, and even more immense family bragging rights.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Original Family Quotes -->
+        <div class="quotes-grid">
+          <div class="quote-card" data-reveal>
+            <blockquote>“Fun and Yum, the perfect Duo.”</blockquote>
+            <div class="quote-author">Darcy</div>
+          </div>
+          <div class="quote-card" data-reveal style="transition-delay: 80ms;">
+            <blockquote>“The judges were highly skilled.”</blockquote>
+            <div class="quote-author">2025 Champion</div>
+          </div>
+          <div class="quote-card" data-reveal style="transition-delay: 160ms;">
+            <blockquote>“Christmas Iron Chef is the highlight of our holiday season. The food is amazing, the competition is fierce, and the memories are priceless.”</blockquote>
+            <div class="quote-author">Nobody Said</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 5: Full-Bleed Festive Crimson Bokeh Photo Wall -->
+    <section id="photowall" class="scenic-crimson">
+      <div class="section-bg">
+        <img src="assets/bg-karaoke-celebration.jpg" data-parallax="0.18" alt="" aria-hidden="true" />
+      </div>
+      <div class="section-veil veil-crimson" aria-hidden="true"></div>
+      <div class="container">
+        <div class="photo-wall-grid" data-reveal>
+          <div>
+            <h2 class="section-title">Snap a Dish, Watch It Live on the Wall</h2>
+            <p class="section-desc" style="margin-top: 16px;">
+              Every photo uploaded during the party appears live on the big screen via Kululu and stays saved in our shared family gallery so everyone can relive the apple dishes, karaoke moments, and trophy wins.
+            </p>
+            <ul class="wall-steps">
+              <li><span class="step-circle">1</span><span>Snap a photo of your dish, your friends, or a karaoke duet on your phone.</span></li>
+              <li><span class="step-circle">2</span><span>Tap <strong>Upload Photos</strong> below or scan the QR code with zero login or app needed.</span></li>
+              <li><span class="step-circle">3</span><span>Watch your snapshot appear live on screen and in our shared 2026 album.</span></li>
+            </ul>
+            <div style="display:flex;flex-wrap:wrap;gap:12px;">
+              <a class="btn btn-white" href="https://app.kululu.com/5mtbmr" target="_blank" rel="noopener">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                Upload Photos from Phone
+              </a>
+              <a class="btn btn-outline-light" href="https://app.kululu.com/s/5mtbmr" target="_blank" rel="noopener">Launch Live Screen Wall ↗</a>
+            </div>
+          </div>
+          <div>
+            <div class="qr-card">
+              <img src="https://api.qrserver.com/v1/create-qr-code/?size=240x240&color=171210&bgcolor=FFFFFF&data=https%3A%2F%2Fapp.kululu.com%2F5mtbmr" alt="QR Code to upload photos to the Christmas Iron Chef Live Photo Wall" />
+              <h3>Scan to Post Live</h3>
+              <p>app.kululu.com/5mtbmr</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Orbiting Polaroid Gallery Preview -->
+        <div class="polaroid-3d-stage" data-reveal>
+          <div class="polaroid-carousel" id="polaroidCarousel" aria-label="3D rotating holiday photo snapshots">
+            <div class="polaroid-card" style="--i: 0;"><img src="assets/hero-christmas-white.jpg" alt="Sunlit Christmas apple galette table" /></div>
+            <div class="polaroid-card" style="--i: 1;"><img src="assets/apple-studio-white.jpg" alt="Crimson Honeycrisp secret ingredient apple" /></div>
+            <div class="polaroid-card" style="--i: 2;"><img src="assets/potluck-spread-white.jpg" alt="Family apple potluck tasting spread" /></div>
+            <div class="polaroid-card" style="--i: 3;"><img src="assets/bg-winter-hall-bokeh.jpg" alt="Edmonton sunlit winter banquet hall" /></div>
+          </div>
+          <div class="polaroid-controls">
+            <button class="btn btn-outline-light btn-sm" id="pausePolaroidBtn" type="button" aria-pressed="false">Pause 3D Wall Orbit</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 6: Allergies & Guest Essentials Over Frosted Pine Windows -->
+    <section id="faq">
+      <div class="section-bg">
+        <img src="assets/bg-winter-windows-bows.jpg" data-parallax="0.14" alt="" aria-hidden="true" />
+      </div>
+      <div class="section-veil veil-hall-crisp" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title">Allergies &amp; Guest Guide</h2>
+          <p class="section-desc">Everything you need before Saturday afternoon at the hall.</p>
+        </div>
+
+        <div class="allergy-banner" role="alert" data-reveal>
+          <div class="allergy-header">
+            <svg class="ico" style="width:22px;height:22px;" viewBox="0 0 24 24" aria-hidden="true"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <h3>No Pineapple: Please Label All Allergens</h3>
+          </div>
+          <p>
+            <strong>Pineapple is a major allergy:</strong> please keep pineapple completely out of every dish.
+            We also may have <strong>1 guest with Cinnamon &amp; Chocolate allergies</strong> (confirming with Janelle). Because Apples pair often with cinnamon, <strong>please label your dish clearly with any allergens it contains</strong> so everyone can taste safely.
+            <span class="allergy-good">Good news: Nuts are OK this year</span>, and we have <strong>1 Vegetarian guest</strong> attending.
+          </p>
+        </div>
+
+        <div class="faq-grid">
+          <article class="faq-item" data-reveal>
+            <h3>What to Bring</h3>
+            <p><strong>Your Apple Dish:</strong> Traditionally each guest brings a dish featuring this year's secret ingredient (Apples), though couples often team up on one. It is completely fine to come empty-handed if things are busy; there is always plenty of food.</p>
+            <p><strong>Allergen Label &amp; Serving Utensil:</strong> Note any allergens beside your dish and bring a serving spoon or tongs if you can.</p>
+            <p><strong>Your Cell Phone:</strong> Used for the Popular Vote scorecard and uploading snapshots to the live photo wall.</p>
+          </article>
+          <article class="faq-item" data-reveal style="transition-delay: 70ms;">
+            <h3>Portion Sizing (~40 Guests)</h3>
+            <p>With about 40 family members and friends expected at the hall this year, there will be plenty of apple dishes to sample. Bite-sized or small tasting portions work wonderfully, though don't stress if your recipe is hard to portion small.</p>
+          </article>
+          <article class="faq-item" data-reveal style="transition-delay: 140ms;">
+            <h3>Dress Code &amp; Karaoke</h3>
+            <p><strong>Dress Code: Casual.</strong> Come comfortable and ready to celebrate 20 years of Christmas Iron Chef.</p>
+            <p><strong>Entertainment:</strong> A <strong>karaoke machine</strong> will be set up at the hall for after judging and prizes, alongside Christmas carols and holiday cheer.</p>
+          </article>
+          <article class="faq-item" data-reveal style="transition-delay: 210ms;">
+            <h3>Parking &amp; Hall Arrival</h3>
+            <p><strong>Plenty of easy parking</strong> at the hall with no parking issues. Exact hall name and street address will be posted here as soon as Janelle confirms the final details.</p>
+            <p>Doors open at <strong>3:30 PM</strong>, and the competition starts promptly at <strong>4:30 PM</strong>.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screen 7: 3D Flippable Letterpress Invitation Hub Over Botanical Linen -->
+    <section id="invite">
+      <div class="section-bg">
+        <img src="assets/bg-frost-linen-botanical.jpg" data-parallax="0.14" alt="" aria-hidden="true" />
+      </div>
+      <div class="section-veil veil-linen" aria-hidden="true"></div>
+      <div class="container">
+        <div class="invite-hub" data-reveal>
+          <div class="invite-copy-box glass-surface">
+            <h2 class="section-title">Share the 2026 Invitation</h2>
+            <p class="section-desc" style="margin-top:16px;">
+              Send one clean link to family and friends: they get the full White Christmas event page, a print-ready letterpress invite card, one-tap <strong>Add to Calendar (.ics)</strong>, and instant access to the live photo wall.
+            </p>
+            <div class="invite-actions">
+              <button class="btn btn-primary" type="button" onclick="downloadICS()">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+                Add to Calendar (.ics)
+              </button>
+              <button class="btn btn-outline" type="button" onclick="copyInviteText()">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                Copy Invite Text
+              </button>
+              <button class="btn btn-outline" type="button" onclick="openModal('inviteModal')">Print Card</button>
+            </div>
+          </div>
+
+          <div class="invite-3d-wrap">
+            <div class="flip-scene" id="flipInviteScene" title="Click to flip invitation card">
+              <!-- Front Face -->
+              <div class="letterpress-card" id="tiltInviteCard">
+                <div class="letterpress-sheen" aria-hidden="true"></div>
+                <svg class="invite-crest" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.1 9.1 21.5 11.2 14.1 13.3 12 22.5 9.9 13.3 2.5 11.2 9.9 9.1Z"/></svg>
+                <div class="inv-top">20-Year Family Tradition</div>
+                <h3 class="inv-heading">Christmas Iron Chef<br />2026</h3>
+                <div class="inv-meta">
+                  <strong>Saturday, December 19, 2026</strong><br />
+                  Doors 3:30 PM · Starts 4:30 PM<br />
+                  Edmonton Hall (Address TBC) · Dress: Casual<br />
+                  Secret Ingredient: <strong>Apples</strong>
+                </div>
+                <div class="inv-foot">“Fun and Yum, the perfect Duo.”</div>
+              </div>
+              <!-- Back Face -->
+              <div class="letterpress-card letterpress-back">
+                <h3>Quick Night-Of Guide</h3>
+                <ul>
+                  <li><strong>Doors / Start:</strong> 3:30 PM arrival · 4:30 PM judging</li>
+                  <li><strong>Secret Ingredient:</strong> Apples (~40 tasting bites)</li>
+                  <li><strong>Format:</strong> Draw for Judges + Popular Vote + Karaoke</li>
+                  <li><strong>Allergies:</strong> No Pineapple · Label all allergens</li>
+                  <li><strong>Photo Wall:</strong> app.kululu.com/5mtbmr</li>
+                </ul>
+              </div>
+            </div>
+            <div class="flip-btn-wrap">
+              <button class="btn btn-outline btn-sm" id="flipCardBtn" type="button" aria-pressed="false">Flip Invitation Card 180°</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <svg class="star-crest" style="width:15px;height:15px;" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.1 9.1 21.5 11.2 14.1 13.3 12 22.5 9.9 13.3 2.5 11.2 9.9 9.1Z"/></svg>
+        <span>© 2006 – 2026 Christmas Iron Chef · Edmonton, Alberta · Peace, Joy &amp; Good Food</span>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Back to Top ↑</a>
+        <button type="button" style="color:var(--red);" onclick="openModal('reviewModal')">Darcy &amp; Janelle Review List</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Digital Invite Modal -->
+  <div class="overlay" id="inviteModal" role="dialog" aria-modal="true" aria-labelledby="inviteTitle">
+    <div class="modal">
+      <button class="modal-close" type="button" onclick="closeModal('inviteModal')" aria-label="Close invitation modal">×</button>
+      <h3 id="inviteTitle" style="font-family:var(--display);font-size:1.95rem;margin-bottom:18px;">Guest Digital Invitation</h3>
+      <div class="letterpress-card" style="margin-bottom:22px;box-shadow:none;">
+        <svg class="invite-crest" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.5 14.1 9.1 21.5 11.2 14.1 13.3 12 22.5 9.9 13.3 2.5 11.2 9.9 9.1Z"/></svg>
+        <div class="inv-top">20-Year Family Christmas Tradition</div>
+        <h3 class="inv-heading">Christmas Iron Chef<br />2026</h3>
+        <div class="inv-meta">
+          <strong>Saturday, December 19, 2026</strong><br />
+          3:30 PM Arrival · 4:30 PM Judging &amp; Popular Vote · Karaoke Finale<br />
+          Edmonton Hall (Address TBC) · Casual Dress · Easy Parking<br />
+          Secret Ingredient: <strong>Apples</strong>
+        </div>
+        <div class="inv-foot">Bring an apple dish (~40 tasting bites), your phone, and label all allergens.<br />No Pineapple · Nuts OK · 1 Vegetarian Guest</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <button class="btn btn-primary" style="flex:1;" type="button" onclick="downloadICS()">Download Calendar (.ics)</button>
+        <button class="btn btn-outline" style="flex:1;" type="button" onclick="copyInviteText()">Copy Text for iMessage</button>
+        <button class="btn btn-outline" style="width:100%;" type="button" onclick="window.print()">
+          <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+          Print / Save Card as PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Darcy & Janelle Review Checklist Modal -->
+  <div class="overlay" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewTitle">
+    <div class="modal">
+      <button class="modal-close" type="button" onclick="closeModal('reviewModal')" aria-label="Close review checklist modal">×</button>
+      <div class="checklist-progress" id="reviewProgress">0 of 6 confirmed</div>
+      <h3 id="reviewTitle" style="font-family:var(--display);font-size:1.95rem;margin-bottom:8px;">Remaining Confirmations for Darcy &amp; Janelle</h3>
+      <p style="font-size:0.875rem;color:var(--ink-muted);margin-bottom:18px;">Updated from Dec 15 call: Apples, 3:30/4:30 PM, ~40 guests, Casual dress, Easy parking, Draw for Judges + Popular Vote, Karaoke, Nuts OK, 1 Vegetarian, No Pineapple. Confirm these 6 remaining items to publish live:</p>
+      <label class="checklist-item"><input type="checkbox" data-review-id="1" /><span><strong>1. Hall Venue Address:</strong> Exact hall name and street address so we can wire Google Maps &amp; Apple Maps links.</span></label>
+      <label class="checklist-item"><input type="checkbox" data-review-id="2" /><span><strong>2. Cinnamon &amp; Chocolate Allergy:</strong> Confirm with Janelle whether Carla is attending and how strongly to flag Cinnamon &amp; Chocolate alongside Apples.</span></label>
+      <label class="checklist-item"><input type="checkbox" data-review-id="3" /><span><strong>3. Evening Schedule &amp; 2025 Winner:</strong> Confirm exact Prizes / Karaoke times and whether to name the 2025 winner in the quote section.</span></label>
+      <label class="checklist-item"><input type="checkbox" data-review-id="4" /><span><strong>4. Scorecard Form:</strong> Clear or duplicate last year's Google Form responses so 2025 and 2026 scores do not mix.</span></label>
+      <label class="checklist-item"><input type="checkbox" data-review-id="5" /><span><strong>5. Kululu Photo Wall (<code>5mtbmr</code>):</strong> Keep existing wall or start a fresh 2026 album?</span></label>
+      <label class="checklist-item" style="border-bottom:none;"><input type="checkbox" data-review-id="6" /><span><strong>6. Hosting &amp; RSVP Choice:</strong> Publish this design live on <code>christmas-iron-chef.com</code> (free) or paste into Webador? Add a free Partiful / Google Form RSVP link?</span></label>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard.</div>
+
+  <!-- Three.js (~118k+ GitHub Stars, MIT) + GSAP 3 & ScrollTrigger (~21k+ GitHub Stars) -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="apple-3d-module.js"></script>
+  <script src="trophy-3d-module.js"></script>
+
+  <script>
+    const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // Progressive entrance + 3D unfold choreography
+    if (!prefersReduced && 'IntersectionObserver' in window) {
+      document.documentElement.classList.add('js-motion');
+      requestAnimationFrame(() => {
+        document.querySelectorAll('[data-enter]').forEach(el => el.classList.add('is-in'));
+      });
+      const revealObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-in');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+      document.querySelectorAll('[data-reveal]').forEach(el => revealObserver.observe(el));
+    } else {
+      document.querySelectorAll('.criteria-card-shell').forEach(el => el.classList.add('no-js-meter'));
+    }
+
+    // Continuous 60fps Scroll Progress Ribbon + Depth Parallax across every Scenic Backdrop
+    const scrollProgressBar = document.getElementById('scrollProgress');
+    const parallaxEls = Array.from(document.querySelectorAll('[data-parallax]'));
+    const nav = document.getElementById('navbar');
+    const navLinks = Array.from(document.querySelectorAll('.nav-links a'));
+    const trackedSections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+
+    let scrollTicking = false;
+    function updateScrollEffects() {
+      scrollTicking = false;
+      const scrollY = window.scrollY;
+      const maxScroll = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+      if (scrollProgressBar) {
+        scrollProgressBar.style.transform = `scaleX(${Math.min(1, Math.max(0, scrollY / maxScroll)).toFixed(4)})`;
+      }
+      nav.classList.toggle('scrolled', scrollY > 36);
+      const y = scrollY + 140;
+      let currentId = '';
+      trackedSections.forEach(sec => {
+        if (sec.offsetTop <= y) currentId = sec.id;
+      });
+      navLinks.forEach(a => {
+        const isCurrent = a.getAttribute('href') === '#' + currentId;
+        a.classList.toggle('active', isCurrent);
+        if (isCurrent) a.setAttribute('aria-current', 'true');
+        else a.removeAttribute('aria-current');
+      });
+
+      if (!prefersReduced) {
+        const vh = window.innerHeight || 800;
+        parallaxEls.forEach(img => {
+          const parent = img.closest('section');
+          if (!parent) return;
+          const rect = parent.getBoundingClientRect();
+          if (rect.bottom < -120 || rect.top > vh + 120) return;
+          const speed = parseFloat(img.dataset.parallax || '0.14');
+          const offset = (rect.top - vh * 0.5) * speed;
+          img.style.transform = `translate3d(0, ${offset.toFixed(1)}px, 0) scale(1.06)`;
+        });
+      }
+    }
+    window.addEventListener('scroll', () => {
+      if (!scrollTicking) {
+        scrollTicking = true;
+        requestAnimationFrame(updateScrollEffects);
+      }
+    }, { passive: true });
+    updateScrollEffects();
+
+    // Mobile Navigation Drawer (with inert + focus management)
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    let lastFocusedBeforeModal = null;
+    function openMobileNav() {
+      mobileDrawer.removeAttribute('inert');
+      mobileDrawer.classList.add('open');
+      mobileDrawer.setAttribute('aria-hidden', 'false');
+      menuToggle.setAttribute('aria-expanded', 'true');
+      menuToggle.setAttribute('aria-label', 'Close navigation menu');
+      document.body.style.overflow = 'hidden';
+      const firstLink = mobileDrawer.querySelector('a, button');
+      if (firstLink) firstLink.focus();
+    }
+    function closeMobileNav(restoreFocus) {
+      mobileDrawer.classList.remove('open');
+      mobileDrawer.setAttribute('aria-hidden', 'true');
+      mobileDrawer.setAttribute('inert', '');
+      menuToggle.setAttribute('aria-expanded', 'false');
+      menuToggle.setAttribute('aria-label', 'Open navigation menu');
+      document.body.style.overflow = '';
+      if (restoreFocus) menuToggle.focus();
+    }
+    menuToggle.addEventListener('click', () => {
+      if (mobileDrawer.classList.contains('open')) closeMobileNav(true);
+      else openMobileNav();
+    });
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => closeMobileNav(false));
+    });
+
+    // Interactive 3D Camera Preset Buttons
+    const presetButtons = Array.from(document.querySelectorAll('[data-preset]'));
+    presetButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const preset = btn.dataset.preset;
+        presetButtons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        if (window.Apple3DStage && typeof window.Apple3DStage.setPreset === 'function') {
+          window.Apple3DStage.setPreset(preset);
+        }
+      });
+    });
+
+    // 3D Stage Pause Toggle (synced with prefers-reduced-motion)
+    const pause3dBtn = document.getElementById('pause3dBtn');
+    function syncPause3dButton() {
+      if (!pause3dBtn) return;
+      const paused = window.Apple3DStage && typeof window.Apple3DStage.isPaused === 'function'
+        ? window.Apple3DStage.isPaused()
+        : prefersReduced;
+      pause3dBtn.setAttribute('aria-pressed', String(paused));
+      pause3dBtn.textContent = paused ? 'Resume 3D' : 'Pause 3D';
+    }
+    if (pause3dBtn) {
+      syncPause3dButton();
+      pause3dBtn.addEventListener('click', () => {
+        const isPaused = pause3dBtn.getAttribute('aria-pressed') === 'true';
+        const next = !isPaused;
+        if (window.Apple3DStage && typeof window.Apple3DStage.setPaused === 'function') {
+          window.Apple3DStage.setPaused(next);
+        }
+        pause3dBtn.setAttribute('aria-pressed', String(next));
+        pause3dBtn.textContent = next ? 'Resume 3D' : 'Pause 3D';
+      });
+      if (window.matchMedia) {
+        const mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+        if (mq.addEventListener) mq.addEventListener('change', () => setTimeout(syncPause3dButton, 50));
+      }
+    }
+
+    // 3D Trophy Celebration & Pause Controls
+    const celebrateTrophyBtn = document.getElementById('celebrateTrophyBtn');
+    const pauseTrophyBtn = document.getElementById('pauseTrophyBtn');
+    if (celebrateTrophyBtn) {
+      celebrateTrophyBtn.addEventListener('click', () => {
+        if (window.Trophy3DStage && typeof window.Trophy3DStage.celebrate === 'function') {
+          window.Trophy3DStage.celebrate();
+        }
+      });
+    }
+    if (pauseTrophyBtn) {
+      const initTrophyPaused = window.Trophy3DStage && typeof window.Trophy3DStage.isPaused === 'function'
+        ? window.Trophy3DStage.isPaused()
+        : prefersReduced;
+      pauseTrophyBtn.setAttribute('aria-pressed', String(initTrophyPaused));
+      pauseTrophyBtn.textContent = initTrophyPaused ? 'Resume 3D' : 'Pause 3D';
+      pauseTrophyBtn.addEventListener('click', () => {
+        const isPaused = pauseTrophyBtn.getAttribute('aria-pressed') === 'true';
+        const next = !isPaused;
+        if (window.Trophy3DStage && typeof window.Trophy3DStage.setPaused === 'function') {
+          window.Trophy3DStage.setPaused(next);
+        }
+        pauseTrophyBtn.setAttribute('aria-pressed', String(next));
+        pauseTrophyBtn.textContent = next ? 'Resume 3D' : 'Pause 3D';
+      });
+    }
+
+    // 3D Polaroid Carousel Pause Toggle
+    const polaroidCarousel = document.getElementById('polaroidCarousel');
+    const pausePolaroidBtn = document.getElementById('pausePolaroidBtn');
+    if (polaroidCarousel && pausePolaroidBtn) {
+      pausePolaroidBtn.addEventListener('click', () => {
+        const paused = polaroidCarousel.classList.toggle('paused');
+        pausePolaroidBtn.setAttribute('aria-pressed', String(paused));
+        pausePolaroidBtn.textContent = paused ? 'Resume 3D Wall Orbit' : 'Pause 3D Wall Orbit';
+      });
+    }
+
+    // Magnetic 3D Card Tilt on Hover (Schedule, Prizes)
+    if (!prefersReduced) {
+      document.querySelectorAll('[data-tilt]').forEach(card => {
+        card.addEventListener('pointermove', e => {
+          const r = card.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width;
+          const y = (e.clientY - r.top) / r.height;
+          const rx = (0.5 - y) * 6;
+          const ry = (x - 0.5) * 7;
+          card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-3px)`;
+        });
+        card.addEventListener('pointerleave', () => {
+          card.style.transform = '';
+        });
+      });
+    }
+
+    // GSAP 3 + ScrollTrigger Scroll-Scrubbed 3D Tabletop Tilt-Up on Potluck Spread
+    if (!prefersReduced && window.gsap && window.ScrollTrigger) {
+      window.gsap.registerPlugin(window.ScrollTrigger);
+      const potluckFrame = document.getElementById('potluck3dFrame');
+      if (potluckFrame) {
+        window.gsap.fromTo(potluckFrame,
+          { rotateX: 14, scale: 0.93, y: 26 },
+          {
+            rotateX: 0,
+            scale: 1,
+            y: 0,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: potluckFrame,
+              start: 'top 92%',
+              end: 'center 52%',
+              scrub: 0.65
+            }
+          }
+        );
+      }
+    }
+
+    // 180° Flippable + Specular Foil Tilt 3D Invitation Card
+    const flipScene = document.getElementById('flipInviteScene');
+    const flipCardBtn = document.getElementById('flipCardBtn');
+    const tiltCard = document.getElementById('tiltInviteCard');
+    let isFlipped = false;
+    function toggleInviteFlip() {
+      isFlipped = !isFlipped;
+      flipScene.classList.toggle('flipped', isFlipped);
+      if (flipCardBtn) {
+        flipCardBtn.setAttribute('aria-pressed', String(isFlipped));
+        flipCardBtn.textContent = isFlipped ? 'Show Front of Invitation' : 'Flip Invitation Card 180°';
+      }
+      if (!isFlipped) flipScene.style.transform = '';
+      else flipScene.style.transform = 'rotateY(180deg)';
+    }
+    if (flipScene) {
+      flipScene.addEventListener('click', toggleInviteFlip);
+      if (flipCardBtn) flipCardBtn.addEventListener('click', toggleInviteFlip);
+      if (!prefersReduced) {
+        flipScene.addEventListener('pointermove', e => {
+          const r = flipScene.getBoundingClientRect();
+          const x = (e.clientX - r.left) / r.width;
+          const y = (e.clientY - r.top) / r.height;
+          const rx = (0.5 - y) * 7;
+          const ry = (x - 0.5) * 9 + (isFlipped ? 180 : 0);
+          flipScene.style.transform = `rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+          if (tiltCard) {
+            tiltCard.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`);
+            tiltCard.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
+          }
+        });
+        flipScene.addEventListener('pointerleave', () => {
+          flipScene.style.transform = isFlipped ? 'rotateY(180deg)' : 'rotateX(0deg) rotateY(0deg)';
+        });
+      }
+    }
+
+    // Lush 3-Depth Festive Flurry Engine: Ice-Blue 6-Point Crystals, Champagne Gold Stars & Crimson Petals
+    // Clearly visible on BOTH Snow White and Christmas Red backgrounds, with subtle pointer breeze!
+    const snowCanvas = document.getElementById('snowCanvas');
+    const snowToggle = document.getElementById('snowToggle');
+    const snowToggleLabel = document.getElementById('snowToggleLabel');
+    let snowActive = !prefersReduced;
+    let snowRaf = null;
+    let flakes = [];
+    let windTarget = 0;
+    let windCurrent = 0;
+
+    window.addEventListener('pointermove', e => {
+      windTarget = ((e.clientX / Math.max(1, window.innerWidth)) - 0.5) * 1.1;
+    }, { passive: true });
+
+    function initFlakes() {
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      snowCanvas.width = Math.floor(w * dpr);
+      snowCanvas.height = Math.floor(h * dpr);
+      const ctx = snowCanvas.getContext('2d');
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const count = w < 640 ? 58 : 96;
+      flakes = Array.from({ length: count }, (_, i) => {
+        const depth = 0.45 + Math.random() * 0.95; // 3-plane parallax depth
+        const roll = i % 10;
+        // 50% faceted ice-blue/silver winter crystals, 30% champagne gold stars, 20% crimson holly petals
+        const kind = roll < 5 ? 'crystal' : (roll < 8 ? 'star' : 'petal');
+        return {
+          kind,
+          depth,
+          x: Math.random() * w,
+          y: Math.random() * h,
+          size: (kind === 'crystal' ? 4.2 : kind === 'star' ? 4.6 : 3.8) * depth,
+          vy: (0.48 + Math.random() * 0.92) * depth,
+          vx: (-0.28 + Math.random() * 0.56) * depth,
+          rot: Math.random() * Math.PI * 2,
+          vrot: (-0.018 + Math.random() * 0.036) * depth,
+          phase: Math.random() * Math.PI * 2,
+          alpha: (0.38 + Math.random() * 0.44) * Math.min(1, depth + 0.15)
+        };
+      });
+    }
+
+    function drawCrystal(ctx, size, alpha) {
+      ctx.strokeStyle = `rgba(92, 128, 168, ${alpha.toFixed(2)})`;
+      ctx.lineWidth = Math.max(0.85, size * 0.16);
+      ctx.lineCap = 'round';
+      for (let a = 0; a < 3; a++) {
+        ctx.save();
+        ctx.rotate((Math.PI / 3) * a);
+        ctx.beginPath();
+        ctx.moveTo(-size, 0);
+        ctx.lineTo(size, 0);
+        // tiny ice barbs
+        const b = size * 0.52;
+        const t = size * 0.28;
+        ctx.moveTo(b, 0); ctx.lineTo(b + t, -t);
+        ctx.moveTo(b, 0); ctx.lineTo(b + t, t);
+        ctx.moveTo(-b, 0); ctx.lineTo(-b - t, -t);
+        ctx.moveTo(-b, 0); ctx.lineTo(-b - t, t);
+        ctx.stroke();
+        ctx.restore();
+      }
+      ctx.fillStyle = `rgba(255, 255, 255, ${(alpha * 0.9).toFixed(2)})`;
+      ctx.beginPath();
+      ctx.arc(0, 0, size * 0.22, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function drawGoldStar(ctx, size, alpha, twinkle) {
+      const rOuter = size * (0.9 + twinkle * 0.22);
+      const rInner = rOuter * 0.28;
+      ctx.fillStyle = `rgba(198, 146, 44, ${alpha.toFixed(2)})`;
+      ctx.beginPath();
+      for (let i = 0; i < 8; i++) {
+        const r = i % 2 === 0 ? rOuter : rInner;
+        const ang = (i * Math.PI) / 4;
+        const px = Math.cos(ang) * r;
+        const py = Math.sin(ang) * r;
+        if (i === 0) ctx.moveTo(px, py);
+        else ctx.lineTo(px, py);
+      }
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    function drawCrimsonPetal(ctx, size, alpha) {
+      ctx.fillStyle = `rgba(192, 25, 38, ${(alpha * 0.65).toFixed(2)})`;
+      ctx.beginPath();
+      ctx.ellipse(0, 0, size * 0.95, size * 0.52, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.fillStyle = `rgba(255, 232, 234, ${(alpha * 0.45).toFixed(2)})`;
+      ctx.beginPath();
+      ctx.ellipse(-size * 0.22, -size * 0.12, size * 0.34, size * 0.16, 0, 0, Math.PI * 2);
+      ctx.fill();
+    }
+
+    function renderSnow() {
+      if (!snowActive || document.hidden) return;
+      const ctx = snowCanvas.getContext('2d');
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      ctx.clearRect(0, 0, w, h);
+      windCurrent += (windTarget - windCurrent) * 0.04;
+
+      flakes.forEach(f => {
+        f.phase += 0.022;
+        f.rot += f.vrot;
+        f.x += f.vx + windCurrent * f.depth + Math.sin(f.phase) * 0.45 * f.depth;
+        f.y += f.vy;
+        if (f.y > h + 14) { f.y = -14; f.x = Math.random() * w; }
+        if (f.x > w + 14) f.x = -14;
+        if (f.x < -14) f.x = w + 14;
+
+        ctx.save();
+        ctx.translate(f.x, f.y);
+        ctx.rotate(f.rot);
+        if (f.kind === 'crystal') drawCrystal(ctx, f.size, f.alpha);
+        else if (f.kind === 'star') drawGoldStar(ctx, f.size, f.alpha, 0.5 + 0.5 * Math.sin(f.phase * 2));
+        else drawCrimsonPetal(ctx, f.size, f.alpha);
+        ctx.restore();
+      });
+      snowRaf = requestAnimationFrame(renderSnow);
+    }
+    function syncSnowState() {
+      if (snowToggle) snowToggle.setAttribute('aria-pressed', String(snowActive));
+      if (snowToggleLabel) snowToggleLabel.textContent = snowActive ? 'Flurry: On' : 'Flurry: Off';
+      snowCanvas.classList.toggle('active', snowActive);
+      if (snowActive) {
+        initFlakes();
+        if (!snowRaf) renderSnow();
+      } else if (snowRaf) {
+        cancelAnimationFrame(snowRaf);
+        snowRaf = null;
+      }
+    }
+    if (snowToggle) {
+      snowToggle.addEventListener('click', () => {
+        snowActive = !snowActive;
+        syncSnowState();
+      });
+      window.addEventListener('resize', () => { if (snowActive) initFlakes(); }, { passive: true });
+      document.addEventListener('visibilitychange', () => {
+        if (!document.hidden && snowActive && !snowRaf) renderSnow();
+      });
+      syncSnowState();
+    }
+
+    // Festive Spark Celebration Helper (for Tasting Pad Votes)
+    function burstSparks(x, y) {
+      if (prefersReduced) return;
+      const colors = ['#C01926', '#E4B14C', '#1B5A38', '#D62432'];
+      for (let i = 0; i < 12; i++) {
+        const dot = document.createElement('span');
+        dot.className = 'spark-burst';
+        const angle = (Math.PI * 2 * i) / 12 + Math.random() * 0.3;
+        const dist = 28 + Math.random() * 36;
+        dot.style.left = `${x}px`;
+        dot.style.top = `${y}px`;
+        dot.style.background = colors[i % colors.length];
+        dot.style.setProperty('--dx', `${(Math.cos(angle) * dist).toFixed(1)}px`);
+        dot.style.setProperty('--dy', `${(Math.sin(angle) * dist).toFixed(1)}px`);
+        document.body.appendChild(dot);
+        setTimeout(() => dot.remove(), 750);
+      }
+    }
+
+    // Live countdown to Sat Dec 19, 2026 3:30 PM MST (UTC-7)
+    const eventTime = new Date('2026-12-19T15:30:00-07:00').getTime();
+    function tick() {
+      const diff = Math.max(0, eventTime - Date.now());
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('cd-days').textContent = String(d).padStart(2, '0');
+      document.getElementById('cd-hours').textContent = String(h).padStart(2, '0');
+      document.getElementById('cd-mins').textContent = String(m).padStart(2, '0');
+      document.getElementById('cd-secs').textContent = String(s).padStart(2, '0');
+    }
+    tick();
+    setInterval(tick, 1000);
+
+    // Modals with focus management & restoration
+    function openModal(id) {
+      lastFocusedBeforeModal = document.activeElement;
+      const overlay = document.getElementById(id);
+      overlay.classList.add('open');
+      document.body.style.overflow = 'hidden';
+      const closeBtn = overlay.querySelector('.modal-close');
+      if (closeBtn) closeBtn.focus();
+    }
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+      if (!mobileDrawer.classList.contains('open')) document.body.style.overflow = '';
+      if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === 'function') {
+        lastFocusedBeforeModal.focus();
+        lastFocusedBeforeModal = null;
+      }
+    }
+    document.querySelectorAll('.overlay').forEach(ov => {
+      ov.addEventListener('click', e => {
+        if (e.target === ov) closeModal(ov.id);
+      });
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.overlay.open').forEach(o => closeModal(o.id));
+        if (mobileDrawer.classList.contains('open')) closeMobileNav(true);
+      }
+    });
+
+    // Toast
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
+    }
+
+    // Copy invite text (with local file:// fallback)
+    function copyInviteText() {
+      const txt = [
+        "You're invited to Christmas Iron Chef 2026 (20-Year Family Tradition).",
+        "Date: Saturday, December 19, 2026",
+        "Time: Doors 3:30 PM · Starts 4:30 PM (Draw for Judges, Popular Vote & Karaoke)",
+        "Venue: Edmonton Hall (Address TBC · plenty of easy parking)",
+        "Dress Code: Casual",
+        "2026 Secret Ingredient: Apples",
+        "Allergies: NO PINEAPPLE (major allergy). Please label all allergens in your dish (note: 1 guest may have Cinnamon/Chocolate allergy; Nuts are OK; 1 Vegetarian guest).",
+        "Details, Scorecard & Live Photo Wall: https://www.christmas-iron-chef.com/"
+      ].join("\n");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(txt)
+          .then(() => showToast('Invite text copied. Ready to paste.'))
+          .catch(() => fallbackCopy(txt));
+      } else {
+        fallbackCopy(txt);
+      }
+    }
+    function fallbackCopy(txt) {
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast('Invite text copied. Ready to paste.');
+      } catch (_) {
+        showToast('Could not copy automatically. Please select text manually.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Generate & download free .ics calendar invite
+    function downloadICS() {
+      const ics = [
+        'BEGIN:VCALENDAR',
+        'VERSION:2.0',
+        'PRODID:-//Christmas Iron Chef//2026//EN',
+        'BEGIN:VEVENT',
+        'UID:christmas-iron-chef-2026@christmas-iron-chef.com',
+        'DTSTAMP:20261215T231000Z',
+        'DTSTART:20261219T223000Z',
+        'DTEND:20261220T033000Z',
+        'SUMMARY:Christmas Iron Chef 2026 (Secret Ingredient: Apples)',
+        'LOCATION:Edmonton Hall (Address TBC), Edmonton, AB',
+        'DESCRIPTION:20-Year Family Tradition. Arrival 3:30 PM, Judging & Popular Vote 4:30 PM, plus Karaoke. Dress Code: Casual. Easy parking. Secret Ingredient: Apples. Allergies: NO PINEAPPLE; please label all allergens (Nuts OK, 1 Vegetarian). Full details & Live Photo Wall: https://www.christmas-iron-chef.com/',
+        'END:VEVENT',
+        'END:VCALENDAR'
+      ].join('\r\n');
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'Christmas-Iron-Chef-2026.ics';
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast('Calendar invite downloaded (.ics).');
+    }
+
+    // Darcy & Janelle Review Checklist persistence
+    const REVIEW_KEY = 'cic2026_darcy_review_v2';
+    const reviewBoxes = Array.from(document.querySelectorAll('[data-review-id]'));
+    function loadReviewState() {
+      let saved = {};
+      try { saved = JSON.parse(localStorage.getItem(REVIEW_KEY) || '{}'); } catch (_) {}
+      reviewBoxes.forEach(cb => {
+        cb.checked = !!saved[cb.dataset.reviewId];
+        cb.closest('.checklist-item').classList.toggle('checked', cb.checked);
+      });
+      updateReviewCounts();
+    }
+    function updateReviewCounts() {
+      const done = reviewBoxes.filter(cb => cb.checked).length;
+      const total = reviewBoxes.length;
+      const left = total - done;
+      document.getElementById('reviewProgress').textContent = `${done} of ${total} confirmed`;
+      document.getElementById('navReviewBtn').textContent = left > 0 ? `Review List (${left})` : 'Review List ✓';
+      document.getElementById('mobileReviewBtn').textContent = left > 0 ? `Darcy & Janelle Review List (${left})` : 'Darcy & Janelle Review List ✓';
+    }
+    reviewBoxes.forEach(cb => {
+      cb.addEventListener('change', () => {
+        cb.closest('.checklist-item').classList.toggle('checked', cb.checked);
+        const state = {};
+        reviewBoxes.forEach(b => { state[b.dataset.reviewId] = b.checked; });
+        try { localStorage.setItem(REVIEW_KEY, JSON.stringify(state)); } catch (_) {}
+        updateReviewCounts();
+      });
+    });
+    loadReviewState();
+
+    // Interactive Party-Night Dish Tasting Pad
+    const TASTING_KEY = 'cic2026_tasting_pad';
+    const tastingForm = document.getElementById('tastingForm');
+    const dishNameInput = document.getElementById('dishNameInput');
+    const dishCatInput = document.getElementById('dishCatInput');
+    const tastingList = document.getElementById('tastingList');
+    const tastingSummary = document.getElementById('tastingSummary');
+
+    let dishes = [];
+    try {
+      const raw = localStorage.getItem(TASTING_KEY);
+      if (raw) dishes = JSON.parse(raw);
+    } catch (_) {}
+
+    function saveDishes() {
+      try { localStorage.setItem(TASTING_KEY, JSON.stringify(dishes)); } catch (_) {}
+    }
+    function clampScore(v) {
+      const n = parseInt(v, 10);
+      if (Number.isNaN(n)) return 0;
+      return Math.max(0, Math.min(10, n));
+    }
+    function escapeHtml(str) {
+      return String(str).replace(/[&<>"']/g, m => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[m]));
+    }
+    function renderDishes() {
+      const votedCount = dishes.filter(d => d.voted).length;
+      tastingSummary.textContent = dishes.length === 0
+        ? '0 Dishes Tracked'
+        : `${dishes.length} Dish${dishes.length === 1 ? '' : 'es'} · ${votedCount} Voted`;
+
+      if (dishes.length === 0) {
+        tastingList.innerHTML = '<div class="tasting-empty">No dishes logged yet. Add the first apple dish you taste on party night to jot your 0–10 notes before submitting on the Google Form.</div>';
+        return;
+      }
+
+      tastingList.innerHTML = dishes.map((d, idx) => {
+        const total = d.taste + d.pres + d.orig;
+        return `
+          <div class="dish-row ${d.voted ? 'voted' : ''}" data-idx="${idx}">
+            <div>
+              <div class="dish-title">${escapeHtml(d.name)}</div>
+              <span class="dish-cat">${escapeHtml(d.cat)}</span>
+            </div>
+            <div class="dish-score-field">
+              <label for="t-${idx}">Taste</label>
+              <input id="t-${idx}" type="number" inputmode="numeric" min="0" max="10" value="${d.taste}" data-field="taste" />
+            </div>
+            <div class="dish-score-field">
+              <label for="p-${idx}">Pitch</label>
+              <input id="p-${idx}" type="number" inputmode="numeric" min="0" max="10" value="${d.pres}" data-field="pres" />
+            </div>
+            <div class="dish-score-field">
+              <label for="o-${idx}">Orig.</label>
+              <input id="o-${idx}" type="number" inputmode="numeric" min="0" max="10" value="${d.orig}" data-field="orig" />
+            </div>
+            <div class="dish-total" aria-label="Total score out of 30">${total}/30</div>
+            <div class="dish-actions">
+              <label class="dish-check">
+                <input type="checkbox" ${d.voted ? 'checked' : ''} data-field="voted" />
+                Voted
+              </label>
+              <button type="button" class="dish-remove" data-remove="${idx}" aria-label="Remove ${escapeHtml(d.name)}">×</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    tastingForm.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = dishNameInput.value.trim();
+      if (!name) return;
+      dishes.unshift({ name, cat: dishCatInput.value, taste: 8, pres: 8, orig: 8, voted: false });
+      dishNameInput.value = '';
+      saveDishes();
+      renderDishes();
+      showToast(`Added "${name}" to your tasting pad.`);
+    });
+
+    tastingList.addEventListener('input', e => {
+      const row = e.target.closest('.dish-row');
+      if (!row) return;
+      const idx = Number(row.dataset.idx);
+      const field = e.target.dataset.field;
+      if (field === 'taste' || field === 'pres' || field === 'orig') {
+        dishes[idx][field] = clampScore(e.target.value);
+        row.querySelector('.dish-total').textContent = `${dishes[idx].taste + dishes[idx].pres + dishes[idx].orig}/30`;
+        saveDishes();
+      }
+    });
+
+    tastingList.addEventListener('change', e => {
+      const row = e.target.closest('.dish-row');
+      if (!row) return;
+      const idx = Number(row.dataset.idx);
+      if (e.target.dataset.field === 'voted') {
+        dishes[idx].voted = e.target.checked;
+        if (e.target.checked) {
+          const rect = e.target.getBoundingClientRect();
+          burstSparks(rect.left + rect.width / 2, rect.top + rect.height / 2);
+        }
+        saveDishes();
+        renderDishes();
+      }
+    });
+
+    tastingList.addEventListener('click', e => {
+      const btn = e.target.closest('[data-remove]');
+      if (!btn) return;
+      const idx = Number(btn.dataset.remove);
+      dishes.splice(idx, 1);
+      saveDishes();
+      renderDishes();
+    });
+
+    renderDishes();
+  </script>
+</body>
+</html>
