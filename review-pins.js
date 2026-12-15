@@ -10,11 +10,12 @@
   const params = new URLSearchParams(window.location.search);
   if (params.get('review') !== '1') return;
 
-  // Paste the deployed Google Apps Script Web App URL from admin.easystriketools@gmail.com here:
-  const GOOGLE_SHEET_WEBHOOK_URL = '';
+  // Deployed Google Apps Script Web App URL (linked to "Christmas Iron Chef 2026 — Website Feedback" Sheet):
+  const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzGy651Ki39Kc40PVM08tFLuP-9S_pqCRCkD6pm4AcCXkpzcbhUuPEM_J-E-0olQyq4xA/exec';
 
   const STORAGE_KEY_PINS = 'cic2026_review_pins_v1';
   const STORAGE_KEY_NAME = 'cic2026_review_name_v1';
+  const STORAGE_KEY_TIP = 'cic2026_review_tip_dismissed_v1';
 
   let pins = [];
   let pinMode = false;
@@ -299,6 +300,28 @@
         display: none;
       }
       .cic-banner.show { display: block; }
+      .cic-welcome-tip {
+        position: fixed;
+        right: 18px;
+        bottom: 76px;
+        z-index: 99991;
+        width: 300px;
+        max-width: calc(100vw - 24px);
+        background: #fff;
+        color: #1f1718;
+        border: 1px solid rgba(124, 23, 32, 0.25);
+        border-radius: 14px;
+        padding: 12px 14px;
+        box-shadow: 0 14px 36px rgba(0, 0, 0, 0.25);
+        font-size: 13px;
+        line-height: 1.45;
+      }
+      .cic-welcome-tip strong { color: #7c1720; }
+      .cic-welcome-tip-actions {
+        display: flex;
+        justify-content: flex-end;
+        margin-top: 8px;
+      }
     `;
     document.head.appendChild(style);
   }
@@ -653,8 +676,28 @@
     document.getElementById('cicPinModeBtn').addEventListener('click', (e) => {
       e.stopPropagation();
       closePopover();
+      const tip = document.getElementById('cicWelcomeTip');
+      if (tip) tip.remove();
+      try { localStorage.setItem(STORAGE_KEY_TIP, '1'); } catch (_) {}
       setPinMode(!pinMode);
     });
+
+    if (!localStorage.getItem(STORAGE_KEY_TIP)) {
+      const tip = document.createElement('div');
+      tip.id = 'cicWelcomeTip';
+      tip.className = 'cic-review-ui cic-welcome-tip';
+      tip.innerHTML = `
+        <div><strong>Leave feedback right on the page:</strong><br>Tap <strong>+ Pin a Comment</strong> below, then click anywhere on the site to drop a note.</div>
+        <div class="cic-welcome-tip-actions">
+          <button type="button" id="cicTipGotIt" class="cic-pop-btn cic-pop-btn-save">Got it</button>
+        </div>
+      `;
+      document.body.appendChild(tip);
+      document.getElementById('cicTipGotIt').addEventListener('click', () => {
+        tip.remove();
+        try { localStorage.setItem(STORAGE_KEY_TIP, '1'); } catch (_) {}
+      });
+    }
 
     document.getElementById('cicCountBtn').addEventListener('click', (e) => {
       e.stopPropagation();
