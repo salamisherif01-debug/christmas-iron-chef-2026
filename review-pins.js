@@ -11,7 +11,7 @@
   if (params.get('review') !== '1') return;
 
   // Deployed Google Apps Script Web App URL (linked to "Christmas Iron Chef 2026 — Website Feedback" Sheet):
-  const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzGy651Ki39Kc40PVM08tFLuP-9S_pqCRCkD6pm4AcCXkpzcbhUuPEM_J-E-0olQyq4xA/exec';
+  const GOOGLE_SHEET_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbzkcTqmhsc0f9MI3h32gpDA966GX08-oxFLb_bAy3jWLpYuG_3dwytyIYmSjouu45cz/exec';
 
   const STORAGE_KEY_PINS = 'cic2026_review_pins_v1';
   const STORAGE_KEY_NAME = 'cic2026_review_name_v1';
