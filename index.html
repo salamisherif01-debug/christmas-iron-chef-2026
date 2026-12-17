@@ -1799,7 +1799,6 @@
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/></svg>
           <span id="snowToggleLabel">Flurry: On</span>
         </button>
-        <button class="btn btn-outline btn-sm nav-review-desktop darcy-review-only" type="button" onclick="openModal('reviewModal')" id="navReviewBtn">Review List (5)</button>
         <button class="btn btn-primary btn-sm nav-invite-cta" type="button" onclick="openModal('inviteModal')">Guest Invite</button>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span class="menu-bar"></span>
@@ -1821,7 +1820,6 @@
     </nav>
     <div class="mobile-drawer-actions">
       <button class="btn btn-primary" type="button" onclick="closeMobileNav(false); openModal('inviteModal');">View Digital Invite</button>
-      <button class="btn btn-outline darcy-review-only" type="button" onclick="closeMobileNav(false); openModal('reviewModal');" id="mobileReviewBtn">Darcy &amp; Janelle Review List (5)</button>
     </div>
   </div>
 
@@ -1968,7 +1966,7 @@
           <article class="time-step-card" data-reveal data-tilt style="transition-delay: 140ms;">
             <div class="time-val">Evening</div>
             <h3>Scoring &amp; Prizes</h3>
-            <p>Both Judges' Draw and Popular Vote scores are tallied to crown our 2026 champions: Overall Winner, Best Savoury Dish, and Best Sweet Dish.</p>
+            <p>Both Judges' Draw and Popular Vote scores are tallied to crown our 2026 champions: Overall Winner, Best Savoury Dish, and Best Sweet or Drinks.</p>
           </article>
           <article class="time-step-card finale" data-reveal data-tilt style="transition-delay: 210ms;">
             <div class="time-val">Finale</div>
@@ -2031,7 +2029,6 @@
               Open Live Scorecard Form
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
             </a>
-            <p class="darcy-note darcy-review-only">Note for Darcy &amp; Janelle: clear or duplicate 2025 Google Form responses before Dec 19.</p>
           </aside>
         </div>
 
@@ -2081,7 +2078,7 @@
             </div>
             <div class="prize-card" data-reveal data-tilt style="transition-delay: 160ms;">
               <div class="prize-role">Category Award</div>
-              <h3 class="prize-title">Best Sweet Dish</h3>
+              <h3 class="prize-title">Best Sweet or Drinks</h3>
               <p>A fun holiday gift, and even more immense family bragging rights.</p>
             </div>
           </div>
@@ -2274,7 +2271,6 @@
       </div>
       <div class="footer-links">
         <a href="#top">Back to Top ↑</a>
-        <button type="button" class="darcy-review-only" style="color:var(--red);" onclick="openModal('reviewModal')">Darcy &amp; Janelle Review List</button>
       </div>
     </div>
   </footer>
@@ -2307,20 +2303,6 @@
     </div>
   </div>
 
-  <!-- Darcy & Janelle Review Checklist Modal -->
-  <div class="overlay" id="reviewModal" role="dialog" aria-modal="true" aria-labelledby="reviewTitle">
-    <div class="modal">
-      <button class="modal-close" type="button" onclick="closeModal('reviewModal')" aria-label="Close review checklist modal">×</button>
-      <div class="checklist-progress" id="reviewProgress">0 of 5 confirmed</div>
-      <h3 id="reviewTitle" style="font-family:var(--display);font-size:1.95rem;margin-bottom:8px;">Remaining Confirmations for Darcy &amp; Janelle</h3>
-      <p style="font-size:0.875rem;color:var(--ink-muted);margin-bottom:18px;">Updated from Dec 15 call &amp; Dec 17 feedback: Apples, 3:30/4:30 PM, 30–40 guests, Casual dress, Easy parking, Draw for Judges + Popular Vote (possible games between rounds), Nuts OK, 1 Vegetarian, No Pineapple. Confirm these 5 remaining items to publish live:</p>
-      <label class="checklist-item"><input type="checkbox" data-review-id="1" /><span><strong>1. Hall Venue Address:</strong> Exact hall name and street address so we can wire Google Maps &amp; Apple Maps links.</span></label>
-      <label class="checklist-item"><input type="checkbox" data-review-id="2" /><span><strong>2. Evening Schedule &amp; 2025 Winner:</strong> Confirm exact Prizes timing and whether to name the 2025 winner in the quote section.</span></label>
-      <label class="checklist-item"><input type="checkbox" data-review-id="3" /><span><strong>3. Scorecard Form:</strong> Clear 2025 responses and replace the 2025 Lemon dish dropdown in place so the website button keeps working.</span></label>
-      <label class="checklist-item"><input type="checkbox" data-review-id="4" /><span><strong>4. Kululu Photo Wall (<code>5mtbmr</code>):</strong> Keep existing wall or start a fresh 2026 album?</span></label>
-      <label class="checklist-item" style="border-bottom:none;"><input type="checkbox" data-review-id="5" /><span><strong>5. Hosting &amp; RSVP Choice:</strong> Publish this design live on <code>christmas-iron-chef.com</code> (free) or paste into Webador? Add a free Partiful / Google Form RSVP link?</span></label>
-    </div>
-  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard.</div>
 
@@ -2333,9 +2315,6 @@
 
   <script>
     const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (new URLSearchParams(window.location.search).get('review') === '1') {
-      document.documentElement.classList.add('review-mode');
-    }
 
     // Progressive entrance + 3D unfold choreography
     if (!prefersReduced && 'IntersectionObserver' in window) {
@@ -2887,37 +2866,6 @@
       showToast('Calendar invite downloaded (.ics).');
     }
 
-    // Darcy & Janelle Review Checklist persistence
-    const REVIEW_KEY = 'cic2026_darcy_review_v2';
-    const reviewBoxes = Array.from(document.querySelectorAll('[data-review-id]'));
-    function loadReviewState() {
-      let saved = {};
-      try { saved = JSON.parse(localStorage.getItem(REVIEW_KEY) || '{}'); } catch (_) {}
-      reviewBoxes.forEach(cb => {
-        cb.checked = !!saved[cb.dataset.reviewId];
-        cb.closest('.checklist-item').classList.toggle('checked', cb.checked);
-      });
-      updateReviewCounts();
-    }
-    function updateReviewCounts() {
-      const done = reviewBoxes.filter(cb => cb.checked).length;
-      const total = reviewBoxes.length;
-      const left = total - done;
-      document.getElementById('reviewProgress').textContent = `${done} of ${total} confirmed`;
-      document.getElementById('navReviewBtn').textContent = left > 0 ? `Review List (${left})` : 'Review List ✓';
-      document.getElementById('mobileReviewBtn').textContent = left > 0 ? `Darcy & Janelle Review List (${left})` : 'Darcy & Janelle Review List ✓';
-    }
-    reviewBoxes.forEach(cb => {
-      cb.addEventListener('change', () => {
-        cb.closest('.checklist-item').classList.toggle('checked', cb.checked);
-        const state = {};
-        reviewBoxes.forEach(b => { state[b.dataset.reviewId] = b.checked; });
-        try { localStorage.setItem(REVIEW_KEY, JSON.stringify(state)); } catch (_) {}
-        updateReviewCounts();
-      });
-    });
-    loadReviewState();
-
     // Interactive Party-Night Dish Tasting Pad
     const TASTING_KEY = 'cic2026_tasting_pad';
     const tastingForm = document.getElementById('tastingForm');
@@ -3036,6 +2984,5 @@
 
     renderDishes();
   </script>
-  <script src="review-pins.js"></script>
 </body>
 </html>
