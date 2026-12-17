@@ -312,6 +312,9 @@
     .nav-links a.active::after {
       transform: scaleX(1);
     }
+    .darcy-review-only { display: none; }
+    html.review-mode .darcy-review-only { display: inline-flex; }
+    html.review-mode p.darcy-review-only { display: block; }
     .nav-actions {
       display: flex;
       align-items: center;
@@ -1696,7 +1699,10 @@
       .nav-inner { gap: 10px; min-width: 0; }
       .brand { font-size: clamp(1rem, 4.3vw, 1.18rem); gap: 6px; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
       .brand .star-crest { width: 15px; height: 15px; }
-      .nav-actions { gap: 8px; flex-shrink: 0; }
+      .darcy-review-only { display: none; }
+    html.review-mode .darcy-review-only { display: inline-flex; }
+    html.review-mode p.darcy-review-only { display: block; }
+    .nav-actions { gap: 8px; flex-shrink: 0; }
       .nav-actions .btn-sm { padding: 0 12px; min-height: 36px; font-size: 0.78rem; }
       .menu-toggle { flex-shrink: 0; width: 42px; height: 42px; }
       .hero { min-height: 680px; padding: 112px 0 56px; align-items: flex-end; }
@@ -1793,7 +1799,7 @@
           <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M4.93 4.93l14.14 14.14M2 12h20M4.93 19.07 19.07 4.93"/></svg>
           <span id="snowToggleLabel">Flurry: On</span>
         </button>
-        <button class="btn btn-outline btn-sm nav-review-desktop" type="button" onclick="openModal('reviewModal')" id="navReviewBtn">Review List (6)</button>
+        <button class="btn btn-outline btn-sm nav-review-desktop darcy-review-only" type="button" onclick="openModal('reviewModal')" id="navReviewBtn">Review List (6)</button>
         <button class="btn btn-primary btn-sm nav-invite-cta" type="button" onclick="openModal('inviteModal')">Guest Invite</button>
         <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
           <span class="menu-bar"></span>
@@ -1815,7 +1821,7 @@
     </nav>
     <div class="mobile-drawer-actions">
       <button class="btn btn-primary" type="button" onclick="closeMobileNav(false); openModal('inviteModal');">View Digital Invite</button>
-      <button class="btn btn-outline" type="button" onclick="closeMobileNav(false); openModal('reviewModal');" id="mobileReviewBtn">Darcy &amp; Janelle Review List (6)</button>
+      <button class="btn btn-outline darcy-review-only" type="button" onclick="closeMobileNav(false); openModal('reviewModal');" id="mobileReviewBtn">Darcy &amp; Janelle Review List (6)</button>
     </div>
   </div>
 
@@ -1957,7 +1963,7 @@
           <article class="time-step-card" data-reveal data-tilt style="transition-delay: 70ms;">
             <div class="time-val">4:30 PM</div>
             <h3>Draw for Judges &amp; Tasting</h3>
-            <p>The competition starts with a live draw for judges alongside the full popular vote. Pitch your dish with 60 seconds of unbashful boasting and score from your phone—with games between rounds of judging.</p>
+            <p>The competition starts with a live draw for judges alongside the full popular vote. Pitch your dish with 60 seconds of unbashful boasting and score from your phone, with possible games between rounds of judging.</p>
           </article>
           <article class="time-step-card" data-reveal data-tilt style="transition-delay: 140ms;">
             <div class="time-val">Evening</div>
@@ -2025,7 +2031,7 @@
               Open Live Scorecard Form
               <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
             </a>
-            <p class="darcy-note">Note for Darcy &amp; Janelle: clear or duplicate 2025 Google Form responses before Dec 19.</p>
+            <p class="darcy-note darcy-review-only">Note for Darcy &amp; Janelle: clear or duplicate 2025 Google Form responses before Dec 19.</p>
           </aside>
         </div>
 
@@ -2269,7 +2275,7 @@
       </div>
       <div class="footer-links">
         <a href="#top">Back to Top ↑</a>
-        <button type="button" style="color:var(--red);" onclick="openModal('reviewModal')">Darcy &amp; Janelle Review List</button>
+        <button type="button" class="darcy-review-only" style="color:var(--red);" onclick="openModal('reviewModal')">Darcy &amp; Janelle Review List</button>
       </div>
     </div>
   </footer>
@@ -2329,6 +2335,9 @@
 
   <script>
     const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (new URLSearchParams(window.location.search).get('review') === '1') {
+      document.documentElement.classList.add('review-mode');
+    }
 
     // Progressive entrance + 3D unfold choreography
     if (!prefersReduced && 'IntersectionObserver' in window) {
@@ -2808,8 +2817,16 @@
       toastTimer = setTimeout(() => t.classList.remove('show'), 2600);
     }
 
+    function getShareUrl() {
+      if (window.location && /^https?:/.test(window.location.protocol)) {
+        return window.location.origin + window.location.pathname;
+      }
+      return 'https://salamisherif01-debug.github.io/christmas-iron-chef-2026/';
+    }
+
     // Copy invite text (with local file:// fallback)
     function copyInviteText() {
+      const shareUrl = getShareUrl();
       const txt = [
         "You're invited to Christmas Iron Chef 2026 (20-Year Family Tradition).",
         "Date: Saturday, December 19, 2026",
@@ -2818,7 +2835,7 @@
         "Dress Code: Casual",
         "2026 Secret Ingredient: Apples",
         "Allergies: NO PINEAPPLE (major allergy). Please label all allergens in your dish (note: 1 guest may have Cinnamon/Chocolate allergy; Nuts are OK; 1 Vegetarian guest).",
-        "Details, Scorecard & Live Photo Wall: https://www.christmas-iron-chef.com/"
+        "Details, Scorecard & Live Photo Wall: " + shareUrl
       ].join("\n");
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(txt)
@@ -2846,18 +2863,19 @@
 
     // Generate & download free .ics calendar invite
     function downloadICS() {
+      const shareUrl = getShareUrl();
       const ics = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
         'PRODID:-//Christmas Iron Chef//2026//EN',
         'BEGIN:VEVENT',
         'UID:christmas-iron-chef-2026@christmas-iron-chef.com',
-        'DTSTAMP:20261215T231000Z',
+        'DTSTAMP:20261217T195200Z',
         'DTSTART:20261219T223000Z',
         'DTEND:20261220T033000Z',
         'SUMMARY:Christmas Iron Chef 2026 (Secret Ingredient: Apples)',
         'LOCATION:Edmonton Hall (Address TBC), Edmonton, AB',
-        'DESCRIPTION:20-Year Family Tradition. Arrival 3:30 PM, Judging & Popular Vote 4:30 PM. Dress Code: Casual. Easy parking. Secret Ingredient: Apples. Allergies: NO PINEAPPLE; please label all allergens (Nuts OK, 1 Vegetarian). Full details & Live Photo Wall: https://www.christmas-iron-chef.com/',
+        'DESCRIPTION:20-Year Family Tradition. Arrival 3:30 PM, Judging & Popular Vote 4:30 PM (possible games between rounds). Dress Code: Casual. Easy parking. Secret Ingredient: Apples. Allergies: NO PINEAPPLE; please label all allergens (Nuts OK, 1 Vegetarian). Full details & Live Photo Wall: ' + shareUrl,
         'END:VEVENT',
         'END:VCALENDAR'
       ].join('\r\n');
